@@ -1,6 +1,6 @@
 # ESTADO DEL PROYECTO: Clases
 
-**Última actualización:** 21/11/2026
+**Última actualización:** 04/12/2026
 **Responsable:** MaikikiaM / Antigravity AI
 
 ## 1. Misión y Alcance
@@ -8,9 +8,10 @@ Repositorio docente privado de apoyo escolar y universitario en Matemáticas, F�
 
 ## 2. Estructura y Estado Operativo
 - `Apuntes-y-Ejercicios/`: Material definitivo para el alumnado y profesorado (.md y .pdf), organizado por materia (`Quimica/`, `Fisica/`, `Matematicas/`) y tema sin prefijos numéricos.
+  - `Quimica/Cinetica-Quimica/`: Guía docente completa de Cinética Química para 2.º Bachillerato PAU Madrid / CEU (`apuntes_cinetica_quimica_2bach_pau_madrid.md` y `.pdf`, 6 págs., sin integrales, con 4 diagramas vectoriales TikZ/PGFPlots y 7 ejemplos resueltos).
   - `Matematicas/Integrales/`: Apuntes maestros completos de cálculo integral (`apuntes_integrales.md` y `.pdf`, 38 págs., 85 bloques de ejemplos / 93 apartados resueltos).
   - `Matematicas/Derivadas/`: Añadida `tabla_derivadas.md` y `.pdf` (2 págs., tabla completa simple/compuesta, derivación logarítmica y 10 ejemplos).
-- `Codigo-Fuente/`: Scripts generadores Python y fuentes LaTeX (.tex) organizados por materia (incluye `Matematicas/apuntes_integrales.tex` y `Matematicas/tabla_derivadas.tex`).
+- `Codigo-Fuente/`: Scripts generadores Python y fuentes LaTeX (.tex) organizados por materia (incluye `Quimica/apuntes_cinetica_quimica_2bach_pau_madrid.tex`, `Matematicas/apuntes_integrales.tex` y `Matematicas/tabla_derivadas.tex`).
 - `Diario-Clases/diario.md`: Seguimiento pedagógico y bitácora estructurada por Alumno (Alumno 1, Alumno 2, Alumno 3...).
 - `Recursos-Oficiales/`: Enunciados oficiales y temarios de apoyo.
 - `registro.txt`: Historial técnico infinito de todas las sesiones de trabajo.

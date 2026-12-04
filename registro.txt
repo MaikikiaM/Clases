@@ -1583,3 +1583,25 @@ NOTA (21/11/2026 - 17:07):
   * [21/11/2026 17:07]: "Hazme una demostracion de division de dos polinomios"
 - Respuesta: Demostración paso a paso de la división euclídea de polinomios en caja (con hueco $0x^2$, cambio de signo al restar y criterio de parada $\deg R < \deg Q$), traducción a la fórmula $\frac{P(x)}{Q(x)} = C(x) + \frac{R(x)}{Q(x)}$ para integrales y ejemplo rápido por Ruffini.
 ================================================================================
+
+SESIÓN: 04/12/2026 - Guía docente completa de Cinética Química (2.º Bachillerato — PAU Madrid / CEU)
+- Prompts literales del usuario:
+  * [04/12/2026 22:03]: "Tengo que dar una clase de cinetica quimica. Puedo hacer cualquier ejercicio de segundo bach pero yo uso integrales y metodos que no se usan en segundo. Hazme unos apuntes de qué debo cubrir para un niño de segundo bach para que lleve cinectica de forma perfecta. Ve al detalle.
+PAU Madrid (en concreto, CEU)"
+  * [04/12/2026 22:23]: "El proceso pdflatex.exe (PID 15300) está congelado desde las 22:07:29 (apenas ha consumido 0,9375 s de CPU, no está compilando).
+
+Motivo exacto
+Paquete faltante en MiKTeX sin -disable-installer: En apuntes_cinetica_quimica_2bach_pau_madrid.tex el agente incluyó paquetes que no están instalados en tu carpeta local C:\Users\migue\AppData\Local\Programs\MiKTeX\tex\latex (como cancel y enumitem, a diferencia de mathtools, tcolorbox o pgfplots, que sí están).
+Bloqueo del instalador automático (pdflatex.packagemanager): El agente lanzó pdflatex -interaction=nonstopmode sin -disable-installer (flag que sí usó en compilaciones previas). Al encontrarse el paquete ausente justo tras cargar amsmath, el log de compilación (apuntes_cinetica_quimica_2bach_pau_madrid.log) se detuvo a mitad de línea y %LOCALAPPDATA%\MiKTeX\miktex\log\pdflatex.log quedó detenido en pdflatex.packagemanager esperando confirmación/descarga en segundo plano (bloqueando incluso el acceso al índice de MiKTeX).
+Cómo desbloquearlo
+En el agente principal: puedes pedirle que cancele task-43 (o matar pdflatex.exe PID 15300), elimine cancel y enumitem del preámbulo de apuntes_cinetica_quimica_2bach_pau_madrid.tex (o los instales desde MiKTeX Console) y recompile pasando -disable-installer a pdflatex."
+- Objetivo: Elaborar unos apuntes docentes exhaustivos para impartir Cinética Química de 2.º Bachillerato (PAU Madrid LOMLOE y colegios CEU) adaptados a un profesor de nivel universitario, evitando integrales y métodos avanzados no exigidos en Bachillerato.
+- Archivos creados/actualizados:
+  * `Apuntes-y-Ejercicios/Quimica/Cinetica-Quimica/apuntes_cinetica_quimica_2bach_pau_madrid.md`: Apuntes completos en Markdown con mapa mental universidad vs. Bachillerato, teoría detallada, 7 ejemplos resueltos, errores frecuentes, cuestiones V/F tipo PAU Madrid y guion de clase de 90 min.
+  * `Codigo-Fuente/Quimica/apuntes_cinetica_quimica_2bach_pau_madrid.tex`: Fuente LaTeX compilado con `pdflatex -interaction=nonstopmode -disable-installer` (2 pasadas, 0 errores, 0 cajas `Overfull \hbox`), incluyendo 4 gráficos vectoriales TikZ/PGFPlots (`[X](t)`, perfiles exo/endo + catalizador, Maxwell-Boltzmann y mecanismo en 2 etapas).
+  * `Apuntes-y-Ejercicios/Quimica/Cinetica-Quimica/apuntes_cinetica_quimica_2bach_pau_madrid.pdf`: PDF resultante de 6 páginas A4 (638.828 bytes; excluido de GitHub por `.gitignore`), validado visualmente página a página mediante `pdftoppm`.
+  * `docs/ia/ESTADO.md`: Actualizado con el nuevo módulo `Quimica/Cinetica-Quimica/`.
+- Verificación técnica:
+  * Comprobados en Python todos los cálculos numéricos de los Ejemplos 1, 2, 3, 5 y 7.
+  * Revisión visual de las 6 páginas renderizadas en PNG (`page-1.png` a `page-6.png`).
+================================================================================

@@ -1,0 +1,632 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-nodecimaldot,es-noquoting]{babel}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage[a4paper, top=1.55cm, bottom=1.65cm, left=1.55cm, right=1.55cm, headheight=14pt]{geometry}
+\usepackage{array,tabularx,booktabs,multicol,multirow}
+\usepackage[table]{xcolor}
+\usepackage[most]{tcolorbox}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,decorations.pathreplacing,positioning}
+\usepackage[hidelinks, bookmarks=true, pdftitle={Guia Docente: Cinetica Quimica 2 Bachillerato PAU Madrid y CEU}, pdfsubject={Cinetica Quimica 2 Bachillerato sin integrales}]{hyperref}
+
+\definecolor{mainblue}{RGB}{24, 76, 120}
+\definecolor{subblue}{RGB}{41, 105, 160}
+\definecolor{softblue}{RGB}{244, 248, 253}
+\definecolor{borderblue}{RGB}{185, 204, 224}
+\definecolor{tipgreen}{RGB}{36, 115, 72}
+\definecolor{tipbg}{RGB}{244, 251, 246}
+\definecolor{alertred}{RGB}{168, 44, 40}
+\definecolor{alertbg}{RGB}{254, 246, 245}
+\definecolor{exampleamber}{RGB}{158, 92, 16}
+\definecolor{examplebg}{RGB}{255, 251, 242}
+\definecolor{slatetext}{RGB}{55, 65, 81}
+
+\titleformat{\section}{\large\bfseries\color{mainblue}}{\thesection.}{0.5em}{}[\vspace{-3pt}\titlerule]
+\titlespacing*{\section}{0pt}{9pt}{5pt}
+\titleformat{\subsection}{\normalsize\bfseries\color{subblue}}{\thesubsection.}{0.45em}{}
+\titlespacing*{\subsection}{0pt}{6pt}{3pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{slatetext}Química 2.\textsuperscript{o} Bachillerato --- PAU Madrid / CEU}
+\fancyhead[R]{\footnotesize\color{slatetext}Cinética Química (Guía Docente Completa)}
+\fancyfoot[L]{\footnotesize\color{slatetext}Material docente --- Enfoque sin integrales ni métodos universitarios}
+\fancyfoot[R]{\footnotesize\color{slatetext}Página \thepage\ de \pageref{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0.4pt}
+
+\newtcolorbox{formulabox}[1]{
+  breakable,
+  enhanced,
+  colback=softblue,
+  colframe=mainblue,
+  arc=1.3mm,
+  boxrule=0.75pt,
+  left=3.2mm, right=3.2mm, top=2mm, bottom=2mm,
+  title={\textbf{#1}},
+  coltitle=white,
+  colbacktitle=mainblue,
+  fonttitle=\small\bfseries,
+  before skip=4pt, after skip=5pt
+}
+
+\newtcolorbox{trucobox}[1]{
+  breakable,
+  enhanced,
+  colback=tipbg,
+  colframe=tipgreen,
+  arc=1.3mm,
+  boxrule=0.75pt,
+  left=3.2mm, right=3.2mm, top=2mm, bottom=2mm,
+  title={\textbf{#1}},
+  coltitle=white,
+  colbacktitle=tipgreen,
+  fonttitle=\small\bfseries,
+  before skip=4pt, after skip=5pt
+}
+
+\newtcolorbox{trampabox}[1]{
+  breakable,
+  enhanced,
+  colback=alertbg,
+  colframe=alertred,
+  arc=1.3mm,
+  boxrule=0.75pt,
+  left=3.2mm, right=3.2mm, top=2mm, bottom=2mm,
+  title={\textbf{#1}},
+  coltitle=white,
+  colbacktitle=alertred,
+  fonttitle=\small\bfseries,
+  before skip=4pt, after skip=5pt
+}
+
+\newtcolorbox{ejemplobox}[1]{
+  breakable,
+  enhanced,
+  colback=examplebg,
+  colframe=exampleamber,
+  arc=1.3mm,
+  boxrule=0.75pt,
+  left=3.2mm, right=3.2mm, top=2mm, bottom=2mm,
+  title={\textbf{#1}},
+  coltitle=white,
+  colbacktitle=exampleamber,
+  fonttitle=\small\bfseries,
+  before skip=4pt, after skip=5pt
+}
+
+\begin{document}
+
+\begin{center}
+  {\LARGE \textbf{\color{mainblue} Guía Docente Completa: Cinética Química}}\\[1.5mm]
+  {\normalsize \color{subblue} \textbf{2.\textsuperscript{o} Bachillerato --- PAU Madrid (LOMLOE) y Colegios CEU}}\\[1mm]
+  {\footnotesize \color{slatetext} Qué enseñar, cómo explicarlo sin integrales ni métodos universitarios, ejemplos resueltos paso a paso y trampas de examen}
+\end{center}
+\vspace{1mm}
+\hrule
+\vspace{3mm}
+
+% ==============================================================================
+\section*{0. Mapa Mental del Profesor: Universidad vs. 2.\textsuperscript{o} Bachillerato (PAU Madrid / CEU)}
+% ==============================================================================
+
+Cuando dominas la cinética universitaria, el principal peligro al dar clase en 2.\textsuperscript{o} de Bachillerato es \textbf{automatizar herramientas matemáticas que el alumno no maneja} (integrar ecuaciones diferenciales, aplicar la aproximación del estado estacionario o derivar la ecuación de Arrhenius). En la Comunidad de Madrid (LOMLOE / PAU y colegios CEU), la cinética se evalúa de forma \textbf{algebraica, experimental y razonada}.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.24}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.3cm} c c >{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Contenido} & \textbf{PAU Madrid} & \textbf{CEU Madrid} & \textbf{Prohibido en clase (nivel universitario)} \\
+\midrule
+Velocidad media ($\Delta[X]/\Delta t$) e instantánea (concepto) & Obligatorio & Obligatorio & Derivar funciones $[A](t)$ analíticamente \\
+Relación estequiométrica entre velocidades & Obligatorio & Obligatorio & Grado de avance ($\xi$) termodinámico \\
+Ley diferencial $v = k[A]^\alpha[B]^\beta$ y unidades de $k$ & \textbf{Estrella} & \textbf{Estrella} & Leyes con inhibición compleja en el denominador \\
+Método de las velocidades iniciales (tablas) & \textbf{Estrella} & \textbf{Estrella} & Regresiones no lineales \\
+Teoría de colisiones, complejo activado y perfiles $E_p$ & Obligatorio & Obligatorio & Teoría de Eyring ($\Delta G^\ddagger, \Delta H^\ddagger, \Delta S^\ddagger$) \\
+Factores: $[C]$, $T$, superficie, catálisis & Obligatorio & Obligatorio & --- \\
+Arrhenius ($k = A\,e^{-E_a/RT}$ y dos temperaturas) & Obligatorio & Obligatorio & Deducirla integrando $d(\ln k)/dT = E_a/(RT^2)$ \\
+Catalizadores vs. Equilibrio ($k$ vs. $K_c$, $\Delta H$) & \textbf{Muy frecuente} & Obligatorio & --- \\
+Mecanismos: etapa lenta, intermedio, catalizador & Conceptual & Frecuente & Estado estacionario de Bodenstein ($d[I]/dt \approx 0$) \\
+Leyes integradas (orden 0, 1, 2) y $t_{1/2}$ & No prioritario & Posible ampliación & \textbf{Deducirlas integrando $\int d[A]/[A]^n$} \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{trucobox}{Traducción directa para el profesor en el aula}
+\small
+\begin{itemize}
+  \item \textbf{Si piensas:} \emph{«Integramos $d[A]/dt = -k[A]$...»} $\longrightarrow$ \textbf{Di en clase:} \emph{«En 2.\textsuperscript{o} Bachillerato no integramos. Con tablas de velocidades iniciales usamos cocientes; si tu colegio pide ecuaciones integradas, se aplica la fórmula cerrada directamente.»}
+  \item \textbf{Si piensas:} \emph{«Calculamos la derivada $d[A]/dt$...»} $\longrightarrow$ \textbf{Di en clase:} \emph{«Escribimos $d[A]/dt$ solo como definición simbólica de la velocidad instantánea (pendiente de la tangente), pero los cálculos numéricos se hacen con $\Delta[A]/\Delta t$ o sustituyendo en $v = k[A]^\alpha[B]^\beta$.»}
+  \item \textbf{Si piensas:} \emph{«Aplicamos estado estacionario al intermedio...»} $\longrightarrow$ \textbf{Di en clase:} \emph{«Manda la etapa más lenta. Si el intermedio sale en la etapa lenta y viene de un equilibrio rápido previo (solo ampliación CEU), se despeja algebraicamente con $K_c$.»}
+\end{itemize}
+\end{trucobox}
+
+% ==============================================================================
+\section{Concepto de Velocidad de Reacción, Estequiometría y Gráficas}
+% ==============================================================================
+
+\subsection{Definición, convenio de signos y unidades}
+La \textbf{velocidad de reacción} mide el cambio de concentración molar ($\text{mol}\cdot\text{L}^{-1}$ o $\text{M}$) de un reactivo o producto por unidad de tiempo. Sus unidades obligatorias en el SI/examen son $\mathbf{mol\cdot L^{-1}\cdot s^{-1}}$ (o $\text{M}\cdot\text{s}^{-1}$; a veces $\text{mol}\cdot\text{L}^{-1}\cdot\text{min}^{-1}$).
+
+\textbf{Convenio:} la velocidad de reacción $v$ es \textbf{siempre positiva} ($v > 0$). Como la concentración de un reactivo disminuye ($\Delta[R] < 0$), siempre se antepone un signo menos en los reactivos.
+
+\subsection{Velocidad media ($\bar{v}$) frente a velocidad instantánea ($v$)}
+Para una reacción general ajustada $\;a\,A + b\,B \longrightarrow c\,C + d\,D\;$:
+
+\begin{formulabox}{Expresión estequiométrica de la velocidad}
+\small
+\[
+\textbf{Velocidad media:}\quad \bar{v} = -\frac{1}{a}\frac{\Delta[A]}{\Delta t} = -\frac{1}{b}\frac{\Delta[B]}{\Delta t} = +\frac{1}{c}\frac{\Delta[C]}{\Delta t} = +\frac{1}{d}\frac{\Delta[D]}{\Delta t}
+\]
+\[
+\textbf{Velocidad instantánea:}\quad v = -\frac{1}{a}\frac{d[A]}{dt} = -\frac{1}{b}\frac{d[B]}{dt} = +\frac{1}{c}\frac{d[C]}{dt} = +\frac{1}{d}\frac{d[D]}{dt}
+\]
+\end{formulabox}
+
+\begin{minipage}[t]{0.55\linewidth}
+\vspace{0pt}
+\textbf{Distinción CRÍTICA en PAU Madrid:}
+\begin{itemize}
+  \item \textbf{Velocidad de desaparición de $A$:} $v_{\text{des}}(A) = -\dfrac{\Delta[A]}{\Delta t} = a\cdot v$.
+  \item \textbf{Velocidad de formación de $C$:} $v_{\text{form}}(C) = +\dfrac{\Delta[C]}{\Delta t} = c\cdot v$.
+  \item \textbf{Velocidad global de reacción:} $v = \dfrac{v_{\text{des}}(A)}{a} = \dfrac{v_{\text{form}}(C)}{c}$.
+\end{itemize}
+\vspace{2pt}
+\textbf{Lectura gráfica de $[X](t)$:}
+\begin{itemize}
+  \item La velocidad media entre $t_1$ y $t_2$ es la pendiente de la \textbf{secante} (en valor absoluto, dividida por el coeficiente).
+  \item La velocidad instantánea en $t_0$ es la pendiente de la \textbf{tangente}. Es máxima en $t=0$ y disminuye al consumirse los reactivos.
+\end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=6.6cm, height=4.6cm,
+  xmin=0, xmax=5.2, ymin=0, ymax=1.15,
+  axis lines=left,
+  xlabel={\scriptsize Tiempo ($t$)},
+  ylabel={\scriptsize Concentración $[X]$},
+  xtick={0.8, 3.2}, xticklabels={$t_1$, $t_2$},
+  ytick=\empty,
+  legend style={at={(0.98,0.62)}, anchor=east, font=\tiny, draw=none, fill=none}
+]
+\addplot[mainblue, thick, domain=0:5, samples=60] {exp(-0.45*x)};
+\addlegendentry{Reactivo $[R]$}
+\addplot[tipgreen, thick, dashed, domain=0:5, samples=60] {1 - exp(-0.45*x)};
+\addlegendentry{Producto $[P]$}
+% Secante en R entre t1=0.8 y t2=3.2
+\addplot[alertred, thick, mark=*, mark size=1.3pt] coordinates {(0.8, 0.6977) (3.2, 0.2369)};
+\node[alertred, font=\tiny, right] at (axis cs:1.85, 0.56) {Secante ($\bar{v}$)};
+% Tangente en t1=0.8
+\addplot[exampleamber, thick, domain=0.15:2.05] {0.6977 - 0.314*(x - 0.8)};
+\node[exampleamber, font=\tiny, right] at (axis cs:1.15, 0.36) {Tangente ($v$)};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+
+\begin{ejemplobox}{Ejemplo 1 (Resuelto): Velocidad media con moles, volumen y estequiometría}
+\small
+\textbf{Enunciado:} Para $\mathrm{N_2(g)} + 3\,\mathrm{H_2(g)} \rightarrow 2\,\mathrm{NH_3(g)}$ en un reactor de $V = 2{,}0\text{ L}$, entre $t_1 = 10\text{ s}$ y $t_2 = 50\text{ s}$ los moles de $\mathrm{H_2}$ pasan de $0{,}80\text{ mol}$ a $0{,}20\text{ mol}$. Calcule: a) velocidad media de desaparición de $\mathrm{H_2}$; b) velocidad media global de reacción; c) velocidad de formación de $\mathrm{NH_3}$ y moles formados en ese intervalo.
+
+\textbf{Resolución:}
+\begin{enumerate}
+  \item \textbf{Convertir moles a molaridad ($M = n/V$):} $[\mathrm{H_2}]_1 = \dfrac{0{,}80}{2{,}0} = 0{,}40\text{ M}$, $\;[\mathrm{H_2}]_2 = \dfrac{0{,}20}{2{,}0} = 0{,}10\text{ M}$, $\;\Delta t = 40\text{ s}$.
+  \item \textbf{a) Desaparición de $\mathrm{H_2}$:} $v_{\text{des}}(\mathrm{H_2}) = -\dfrac{0{,}10 - 0{,}40}{40} = \mathbf{7{,}5 \times 10^{-3}\text{ mol}\cdot\text{L}^{-1}\cdot\text{s}^{-1}}$.
+  \item \textbf{b) Velocidad global:} $\bar{v} = \dfrac{v_{\text{des}}(\mathrm{H_2})}{3} = \dfrac{7{,}5\times 10^{-3}}{3} = \mathbf{2{,}5 \times 10^{-3}\text{ mol}\cdot\text{L}^{-1}\cdot\text{s}^{-1}}$.
+  \item \textbf{c) Formación de $\mathrm{NH_3}$:} $v_{\text{form}}(\mathrm{NH_3}) = 2\,\bar{v} = \mathbf{5{,}0 \times 10^{-3}\text{ mol}\cdot\text{L}^{-1}\cdot\text{s}^{-1}}$. En $40\text{ s}$: $\Delta[\mathrm{NH_3}] = 5{,}0\times 10^{-3}\cdot 40 = 0{,}20\text{ M} \implies \Delta n(\mathrm{NH_3}) = 0{,}20 \cdot 2{,}0 = \mathbf{0{,}40\text{ mol}}$.
+\end{enumerate}
+\end{ejemplobox}
+
+% ==============================================================================
+\section{Ley Diferencial de Velocidad, Órdenes y Unidades de $k$}
+% ==============================================================================
+
+\subsection{Ecuación de velocidad y regla de oro de los órdenes}
+Para $a\,A + b\,B \rightarrow \text{Productos}$, la \textbf{ecuación de velocidad} experimental es:
+\[
+v = k \cdot [A]^\alpha \cdot [B]^\beta
+\]
+\begin{itemize}
+  \item \textbf{$k$ (constante de velocidad):} solo depende de la \textbf{temperatura ($T$)} y de la presencia de un \textbf{catalizador}. \textbf{NO} depende de $[A]$, $[B]$, la presión ni el volumen.
+  \item \textbf{$\alpha, \beta$ (órdenes parciales)} y \textbf{$n = \alpha + \beta$ (orden total):} se hallan \textbf{experimentalmente} (normalmente $0, 1, 2$, aunque pueden ser fraccionarios). Si $\alpha = 0$, $v$ no depende de $[A]$.
+  \item \textbf{Regla de oro PAU:} $\alpha$ y $\beta$ \textbf{NO coinciden en general} con los coeficientes estequiométricos $a$ y $b$. Solo coinciden si el enunciado asegura que la reacción es \textbf{elemental} (una única etapa).
+\end{itemize}
+
+\subsection{Deducción dimensional de las unidades de $k$}
+En PAU Madrid penalizan omitir o equivocar las unidades de $k$. Se deducen siempre despejando $k = \dfrac{v}{[A]^\alpha[B]^\beta}$:
+\[
+[k] = \frac{\text{mol}\cdot\text{L}^{-1}\cdot\text{s}^{-1}}{(\text{mol}\cdot\text{L}^{-1})^n} = \text{mol}^{1-n}\cdot\text{L}^{n-1}\cdot\text{s}^{-1}
+\]
+
+\begin{center}
+\renewcommand{\arraystretch}{1.18}
+\footnotesize
+\begin{tabular}{@{}clll@{}}
+\toprule
+\textbf{Orden total ($n$)} & \textbf{Ejemplo de ley} & \textbf{Unidades de $k$} & \textbf{Pista rápida en examen} \\
+\midrule
+$n = 0$ & $v = k$ & $\text{mol}\cdot\text{L}^{-1}\cdot\text{s}^{-1}$ & Mismas unidades que la velocidad \\
+$n = 1$ & $v = k[A]$ & $\text{s}^{-1}$ & Solo tiempo$^{-1}$ \\
+$n = 2$ & $v = k[A]^2$ o $k[A][B]$ & $\text{L}\cdot\text{mol}^{-1}\cdot\text{s}^{-1}$ & L mol$^{-1}$ s$^{-1}$ \\
+$n = 3$ & $v = k[A]^2[B]$ & $\text{L}^2\cdot\text{mol}^{-2}\cdot\text{s}^{-1}$ & L$^2$ mol$^{-2}$ s$^{-1}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Método de las Velocidades Iniciales (Sin integrales)}
+\begin{trucobox}{Protocolo en 5 pasos para tablas experimentales}
+\small
+\begin{enumerate}
+  \item Escribir la ley genérica: $v = k\,[A]^\alpha\,[B]^\beta$.
+  \item Elegir dos experimentos $(i, j)$ donde \textbf{solo cambie $A$} ($[B]$ constante) y dividir $\dfrac{v_j}{v_i} = \left(\dfrac{[A]_j}{[A]_i}\right)^\alpha$ (se cancelan $k$ y $[B]^\beta$). Si el cociente no es exacto por error experimental ($2{,}03 \approx 2$) o no es entero, usar $\alpha = \dfrac{\ln(v_j/v_i)}{\ln([A]_j/[A]_i)}$.
+  \item Repetir para hallar $\beta$. \emph{Si ningún par mantiene $[A]$ constante}, elegir dos experimentos cualesquiera $(p, q)$ y sustituir el $\alpha$ ya hallado: $\dfrac{v_q}{v_p} = \left(\dfrac{[A]_q}{[A]_p}\right)^\alpha \left(\dfrac{[B]_q}{[B]_p}\right)^\beta$.
+  \item Despejar $k$ usando un experimento (y comprobar mentalmente con otro) + \textbf{escribir sus unidades}.
+  \item En preguntas de cambio de volumen $V$ a $T$ constante: recordar que $[X] = n_X / V$ cambia en proporción inversa a $V$, mientras que \textbf{$k$ no cambia}.
+\end{enumerate}
+\end{trucobox}
+
+\begin{ejemplobox}{Ejemplo 2 (Resuelto): Tabla estándar PAU Madrid + cambio de volumen}
+\small
+\textbf{Enunciado:} Para $2\,\mathrm{NO(g)} + \mathrm{O_2(g)} \rightarrow 2\,\mathrm{NO_2(g)}$ a $25\,^\circ\text{C}$ se miden las velocidades iniciales:
+\begin{center}
+\footnotesize
+\begin{tabular}{@{}cccc@{}}
+\toprule
+\textbf{Exp.} & $[\mathrm{NO}]_0$ ($\text{M}$) & $[\mathrm{O_2}]_0$ ($\text{M}$) & $v_0$ ($\text{mol}\cdot\text{L}^{-1}\cdot\text{s}^{-1}$) \\
+\midrule
+1 & $0{,}010$ & $0{,}010$ & $7{,}0 \times 10^{-5}$ \\
+2 & $0{,}020$ & $0{,}010$ & $2{,}8 \times 10^{-4}$ \\
+3 & $0{,}010$ & $0{,}030$ & $2{,}1 \times 10^{-4}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{a) Órdenes y ley:} Planteamos $v = k\,[\mathrm{NO}]^\alpha\,[\mathrm{O_2}]^\beta$.
+\begin{itemize}
+  \item Exp. 2 / Exp. 1 ($[\mathrm{O_2}]$ constante): $\dfrac{2{,}8\times 10^{-4}}{7{,}0\times 10^{-5}} = 4 = \left(\dfrac{0{,}020}{0{,}010}\right)^\alpha = 2^\alpha \implies \mathbf{\alpha = 2}$.
+  \item Exp. 3 / Exp. 1 ($[\mathrm{NO}]$ constante): $\dfrac{2{,}1\times 10^{-4}}{7{,}0\times 10^{-5}} = 3 = \left(\dfrac{0{,}030}{0{,}010}\right)^\beta = 3^\beta \implies \mathbf{\beta = 1}$.
+  \item Orden total: $n = 2 + 1 = \mathbf{3}$. Ley de velocidad: $\mathbf{v = k\,[\mathrm{NO}]^2\,[\mathrm{O_2}]}$.
+\end{itemize}
+\textbf{b) Constante $k$:} Con el Exp. 1: $k = \dfrac{7{,}0\times 10^{-5}}{(0{,}010)^2(0{,}010)} = \dfrac{7{,}0\times 10^{-5}}{1{,}0\times 10^{-6}} = \mathbf{70\text{ L}^2\cdot\text{mol}^{-2}\cdot\text{s}^{-1}}$.
+
+\textbf{c) Si se reduce $V$ a la mitad a $T$ constante:} Todas las concentraciones se duplican ($[\mathrm{NO}]' = 2[\mathrm{NO}]$, $[\mathrm{O_2}]' = 2[\mathrm{O_2}]$) y $k$ no cambia: $v' = k\,(2[\mathrm{NO}])^2\,(2[\mathrm{O_2}]) = \mathbf{8\,v}$ (la velocidad se multiplica por $8$).
+\end{ejemplobox}
+
+\begin{ejemplobox}{Ejemplo 3 (Resuelto): Orden cero y tabla sin pares constantes (nivel CEU)}
+\small
+\textbf{Enunciado:} Para $A + B + C \rightarrow P$ se dispone de:
+Exp. 1: $(0{,}10,\; 0{,}10,\; 0{,}10) \to v_1 = 2{,}0\times 10^{-3}$;
+Exp. 2: $(0{,}20,\; 0{,}10,\; 0{,}10) \to v_2 = 2{,}0\times 10^{-3}$;
+Exp. 3: $(0{,}10,\; 0{,}30,\; 0{,}10) \to v_3 = 6{,}0\times 10^{-3}$;
+Exp. 4: $(0{,}30,\; 0{,}20,\; 0{,}20) \to v_4 = 1{,}6\times 10^{-2}$ (todo en $\text{M}$ y $\text{M}\cdot\text{s}^{-1}$).
+
+\textbf{Resolución:}
+\begin{itemize}
+  \item Exp. 2 / Exp. 1: $\dfrac{2{,}0\times 10^{-3}}{2{,}0\times 10^{-3}} = 1 = 2^\alpha \implies \mathbf{\alpha = 0}$ ($A$ no influye en la velocidad).
+  \item Exp. 3 / Exp. 1: $\dfrac{6{,}0\times 10^{-3}}{2{,}0\times 10^{-3}} = 3 = 3^\beta \implies \mathbf{\beta = 1}$.
+  \item Exp. 4 / Exp. 1 (cambian los tres): $\dfrac{1{,}6\times 10^{-2}}{2{,}0\times 10^{-3}} = 8 = 3^0 \cdot 2^1 \cdot 2^\gamma = 2\cdot 2^\gamma \implies 2^\gamma = 4 \implies \mathbf{\gamma = 2}$.
+  \item Ley: $\mathbf{v = k\,[B]\,[C]^2}$ (orden total $= 3$); $\;k = \dfrac{2{,}0\times 10^{-3}}{0{,}10\cdot(0{,}10)^2} = \mathbf{2{,}0\text{ L}^2\cdot\text{mol}^{-2}\cdot\text{s}^{-1}}$.
+\end{itemize}
+\end{ejemplobox}
+
+% ==============================================================================
+\section{Teorías de la Reacción Química y Perfiles Energéticos}
+% ==============================================================================
+
+\begin{itemize}
+  \item \textbf{Teoría de colisiones:} Solo reaccionan las moléculas que sufren un \textbf{choque eficaz}, que exige dos condiciones simultáneas: (1) \textbf{energía cinética suficiente} ($E \ge E_a$) para romper los enlaces iniciales, y (2) \textbf{orientación espacial adecuada}.
+  \item \textbf{Complejo activado ($\ddagger$):} Agrupación atómica intermedia de máxima energía e inestabilidad (estado de transición) en la que los enlaces antiguos se están rompiendo y los nuevos formándose.
+  \item \textbf{Relación energética fundamental:}
+  \[
+  \Delta H = E_{\text{productos}} - E_{\text{reactivos}} = E_{a,\text{dir}} - E_{a,\text{inv}}
+  \]
+  Exotérmica ($\Delta H < 0 \Rightarrow E_{a,\text{dir}} < E_{a,\text{inv}}$); Endotérmica ($\Delta H > 0 \Rightarrow E_{a,\text{dir}} > E_{a,\text{inv}}$).
+\end{itemize}
+
+\begin{center}
+\begin{tikzpicture}
+% Perfil exotérmico + catalizador (izquierda)
+\begin{axis}[
+  width=8.6cm, height=5.1cm,
+  xmin=0, xmax=10, ymin=0, ymax=10.5,
+  axis lines=left,
+  xlabel={\scriptsize Coordenada de reacción (avance)},
+  ylabel={\scriptsize Energía potencial ($E_p$)},
+  xtick=\empty, ytick=\empty,
+  title={\footnotesize \textbf{Reacción exotérmica ($\Delta H < 0$): efecto del catalizador}},
+  title style={font=\footnotesize, yshift=-2pt}
+]
+% Curva sin catalizador
+\addplot[mainblue, very thick, smooth] coordinates {
+  (0.4, 4.5) (1.8, 4.5) (3.2, 6.4) (4.7, 9.2) (6.2, 5.8) (7.8, 2.0) (9.5, 2.0)
+};
+% Curva con catalizador
+\addplot[tipgreen, very thick, dashed, smooth] coordinates {
+  (1.8, 4.5) (3.2, 5.4) (4.7, 6.7) (6.2, 4.3) (7.8, 2.0)
+};
+% Líneas horizontales guía
+\draw[dotted, gray] (axis cs:0.4, 4.5) -- (axis cs:5.6, 4.5);
+\draw[dotted, gray] (axis cs:4.5, 2.0) -- (axis cs:9.5, 2.0);
+\draw[dotted, gray] (axis cs:1.8, 9.2) -- (axis cs:6.8, 9.2);
+\draw[dotted, tipgreen!70!black] (axis cs:2.8, 6.7) -- (axis cs:5.0, 6.7);
+% Etiquetas R, P, Complejos
+\node[font=\scriptsize\bfseries, mainblue] at (axis cs:1.1, 4.95) {$R$};
+\node[font=\scriptsize\bfseries, mainblue] at (axis cs:8.7, 2.45) {$P$};
+\node[font=\scriptsize\bfseries, mainblue] at (axis cs:4.7, 9.75) {$\ddagger$ (sin cat.)};
+\node[font=\scriptsize\bfseries, tipgreen!80!black] at (axis cs:4.7, 7.25) {$\ddagger'$ (con cat.)};
+% Flechas Ea_dir, Ea'_dir, Ea_inv, dH
+\draw[<->, >=stealth, mainblue, thick] (axis cs:2.1, 4.5) -- (axis cs:2.1, 9.2) node[midway, left, font=\tiny] {$E_{a,\text{dir}}$};
+\draw[<->, >=stealth, tipgreen!80!black, thick] (axis cs:3.6, 4.5) -- (axis cs:3.6, 6.7) node[midway, right, font=\tiny, fill=white, inner sep=0.6pt] {$E'_{a,\text{dir}}$};
+\draw[<->, >=stealth, alertred, thick] (axis cs:6.6, 2.0) -- (axis cs:6.6, 9.2) node[midway, right, font=\tiny] {$E_{a,\text{inv}}$};
+\draw[->, >=stealth, exampleamber, thick] (axis cs:5.5, 4.5) -- (axis cs:5.5, 2.0) node[midway, left, font=\tiny] {$\Delta H < 0$};
+\end{axis}
+\end{tikzpicture}
+\hfill
+\begin{tikzpicture}
+% Perfil endotérmico (derecha)
+\begin{axis}[
+  width=7.4cm, height=5.1cm,
+  xmin=0, xmax=10, ymin=0, ymax=10.5,
+  axis lines=left,
+  xlabel={\scriptsize Coordenada de reacción},
+  ylabel={\scriptsize $E_p$},
+  xtick=\empty, ytick=\empty,
+  title={\footnotesize \textbf{Reacción endotérmica ($\Delta H > 0$)}},
+  title style={font=\footnotesize, yshift=-2pt}
+]
+\addplot[mainblue, very thick, smooth] coordinates {
+  (0.4, 2.2) (1.8, 2.2) (3.4, 5.2) (5.0, 8.8) (6.5, 6.4) (7.8, 5.2) (9.5, 5.2)
+};
+\draw[dotted, gray] (axis cs:0.4, 2.2) -- (axis cs:6.2, 2.2);
+\draw[dotted, gray] (axis cs:5.5, 5.2) -- (axis cs:9.5, 5.2);
+\draw[dotted, gray] (axis cs:2.4, 8.8) -- (axis cs:7.2, 8.8);
+\node[font=\scriptsize\bfseries, mainblue] at (axis cs:1.1, 2.65) {$R$};
+\node[font=\scriptsize\bfseries, mainblue] at (axis cs:8.7, 5.65) {$P$};
+\node[font=\scriptsize\bfseries, mainblue] at (axis cs:5.0, 9.45) {$\ddagger$};
+\draw[<->, >=stealth, mainblue, thick] (axis cs:2.6, 2.2) -- (axis cs:2.6, 8.8) node[midway, left, font=\tiny] {$E_{a,\text{dir}}$};
+\draw[<->, >=stealth, alertred, thick] (axis cs:7.0, 5.2) -- (axis cs:7.0, 8.8) node[midway, right, font=\tiny] {$E_{a,\text{inv}}$};
+\draw[->, >=stealth, exampleamber, thick] (axis cs:6.0, 2.2) -- (axis cs:6.0, 5.2) node[midway, right, font=\tiny] {$\Delta H > 0$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+
+\begin{ejemplobox}{Ejemplo 4 (Resuelto): Cálculo energético con catalizador}
+\small
+Una reacción reversible tiene $\Delta H = -45\text{ kJ}\cdot\text{mol}^{-1}$ y $E_{a,\text{dir}} = 80\text{ kJ}\cdot\text{mol}^{-1}$. Con catalizador, $E'_{a,\text{dir}} = 52\text{ kJ}\cdot\text{mol}^{-1}$.
+\begin{itemize}
+  \item Sin catalizador: $E_{a,\text{inv}} = E_{a,\text{dir}} - \Delta H = 80 - (-45) = \mathbf{125\text{ kJ}\cdot\text{mol}^{-1}}$.
+  \item Con catalizador: baja la barrera en $80 - 52 = 28\text{ kJ}\cdot\text{mol}^{-1}$, mientras $\Delta H = -45\text{ kJ}\cdot\text{mol}^{-1}$ \textbf{no varía}. Por tanto, $E'_{a,\text{inv}} = 52 - (-45) = \mathbf{97\text{ kJ}\cdot\text{mol}^{-1}}$ ($= 125 - 28$).
+\end{itemize}
+\end{ejemplobox}
+
+% ==============================================================================
+\section{Factores que Modifican la Velocidad y Ecuación de Arrhenius}
+% ==============================================================================
+
+\begin{enumerate}
+  \item \textbf{Naturaleza de los reactivos:} enlaces fuertes que romper $\Rightarrow E_a$ alta $\Rightarrow$ reacción lenta; reacciones iónicas en disolución acuosa $\Rightarrow E_a$ muy baja $\Rightarrow$ casi instantáneas.
+  \item \textbf{Superficie de contacto (estado de agregación):} en sistemas heterogéneos, pulverizar un sólido aumenta la superficie expuesta $\Rightarrow$ más choques por segundo $\Rightarrow$ mayor $v$ (sin cambiar $k$).
+  \item \textbf{Concentración (y $P/V$ en gases):} al aumentar $[A]$, hay más moléculas por unidad de volumen $\Rightarrow$ mayor frecuencia de choques eficaces $\Rightarrow$ aumenta $v$ (si $\alpha > 0$), pero \textbf{$k$ NO cambia}. En gases a $T$ constante, reducir $V$ aumenta $[A] = n/V$ y sube $v$; añadir un gas inerte a $V$ constante no modifica $[A]$ ni $v$.
+  \item \textbf{Temperatura (Maxwell-Boltzmann y Ecuación de Arrhenius):}
+\end{enumerate}
+
+\begin{minipage}[t]{0.54\linewidth}
+\vspace{0pt}
+\textbf{Explicación microscópica:} al subir $T$, la curva de distribución de energías de \textbf{Maxwell-Boltzmann} se aplana y se desplaza hacia energías mayores, aumentando \textbf{exponencialmente} la fracción de moléculas con $E \ge E_a$ (área sombreada).
+
+\begin{formulabox}{Ecuación de Arrhenius (sin deducción integral)}
+\small
+\[
+k = A \cdot e^{-\frac{E_a}{R\cdot T}} \qquad \Longleftrightarrow \qquad \ln\left(\frac{k_2}{k_1}\right) = \frac{E_a}{R}\left(\frac{1}{T_1} - \frac{1}{T_2}\right)
+\]
+\begin{itemize}
+  \item $E_a$: \textbf{en $\text{J}\cdot\text{mol}^{-1}$} (multiplicar $\text{kJ}$ por $1000$).
+  \item $R = 8{,}314\text{ J}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$ (o valor del enunciado).
+  \item $T$: \textbf{en Kelvin} ($T = t(^\circ\text{C}) + 273$ o $+273{,}15$).
+  \item $A$: factor preexponencial (mismas unidades que $k$).
+\end{itemize}
+\end{formulabox}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.43\linewidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=6.9cm, height=4.9cm,
+  xmin=0, xmax=7.5, ymin=0, ymax=0.82,
+  axis lines=left,
+  xlabel={\scriptsize Energía cinética ($E$)},
+  ylabel={\scriptsize Fracción de moléculas},
+  xtick={4.0}, xticklabels={$E_a$},
+  ytick=\empty,
+  legend style={at={(0.98,0.96)}, anchor=north east, font=\tiny, draw=none, fill=none}
+]
+% T1 baja
+\addplot[mainblue, very thick, domain=0:7.3, samples=90] {1.5*x*exp(-1.15*x)};
+\addlegendentry{$T_1$ (menor)}
+% T2 alta
+\addplot[alertred, very thick, domain=0:7.3, samples=90] {0.65*x*exp(-0.68*x)};
+\addlegendentry{$T_2 > T_1$}
+% Sombreado T1 >= Ea
+\addplot[fill=mainblue!25, draw=none, domain=4.0:7.3, samples=40] {1.5*x*exp(-1.15*x)} \closedcycle;
+% Sombreado extra T2 >= Ea
+\addplot[fill=alertred!22, draw=none, domain=4.0:7.3, samples=40] {0.65*x*exp(-0.68*x)} \closedcycle;
+% Volver a pintar curvas encima del relleno
+\addplot[mainblue, very thick, domain=0:7.3, samples=90, forget plot] {1.5*x*exp(-1.15*x)};
+\addplot[alertred, very thick, domain=0:7.3, samples=90, forget plot] {0.65*x*exp(-0.68*x)};
+\draw[dashed, thick] (axis cs:4.0, 0) -- (axis cs:4.0, 0.72);
+\node[font=\tiny, align=center] at (axis cs:5.55, 0.30) {Chocando con\\$E \ge E_a$};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+
+\textbf{Cadena lógica obligatoria para justificar el efecto de $T$ en PAU:}
+\[
+T\uparrow \;\implies\; \frac{E_a}{RT}\downarrow \;\implies\; -\frac{E_a}{RT}\text{ menos negativo (aumenta)} \;\implies\; e^{-\frac{E_a}{RT}}\uparrow \;\implies\; k\uparrow \;\implies\; v\uparrow
+\]
+
+\begin{ejemplobox}{Ejemplo 5 (Resuelto): Ecuación de Arrhenius a dos temperaturas}
+\small
+Para una reacción de primer orden, $k_1 = 1{,}5\times 10^{-4}\text{ s}^{-1}$ a $27\,^\circ\text{C}$ ($300\text{ K}$) y $k_2 = 6{,}0\times 10^{-3}\text{ s}^{-1}$ a $77\,^\circ\text{C}$ ($350\text{ K}$). Con $R = 8{,}314\text{ J}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$:
+\[
+\ln\left(\frac{6{,}0\times 10^{-3}}{1{,}5\times 10^{-4}}\right) = \frac{E_a}{8{,}314}\left(\frac{1}{300} - \frac{1}{350}\right) \implies \ln(40) = \frac{E_a}{8{,}314}\cdot (4{,}7619\times 10^{-4})
+\]
+\[
+E_a = \frac{3{,}6889 \times 8{,}314}{4{,}7619\times 10^{-4}} \approx 64\,406\text{ J}\cdot\text{mol}^{-1} = \mathbf{64{,}4\text{ kJ}\cdot\text{mol}^{-1}}
+\]
+Factor preexponencial: $A = k_1\,e^{E_a/(RT_1)} = 1{,}5\times 10^{-4}\cdot e^{64406/(8{,}314\cdot 300)} \approx \mathbf{2{,}46\times 10^{7}\text{ s}^{-1}}$.
+\end{ejemplobox}
+
+\begin{trampabox}{Catalizadores vs. Equilibrio Químico (Pregunta fija en PAU Madrid)}
+\small
+Un \textbf{catalizador positivo} acelera la reacción proporcionando un \textbf{mecanismo alternativo con menor $E_a$} y se recupera químicamente inalterado (catálisis homogénea, heterogénea o enzimática; un \textbf{inhibidor} la frena).
+\begin{itemize}
+  \item \textbf{SÍ cambia:} el mecanismo, $E_{a,\text{dir}}$ y $E_{a,\text{inv}}$ (bajan igual), $k_{\text{dir}}$ y $k_{\text{inv}}$ (suben en igual proporción), $v_{\text{dir}}$ y $v_{\text{inv}}$, y \textbf{disminuye el tiempo necesario para alcanzar el equilibrio}.
+  \item \textbf{NO cambia:} $\Delta H$, $\Delta S$, $\Delta G$, espontaneidad, \textbf{$K_c$ ni $K_p$} (porque $K_c = k_{\text{dir}}/k_{\text{inv}}$), ni el rendimiento final.
+\end{itemize}
+\end{trampabox}
+
+% ==============================================================================
+\section{Mecanismos de Reacción (PAU Madrid y Ampliación CEU)}
+% ==============================================================================
+
+\begin{minipage}[t]{0.56\linewidth}
+\vspace{0pt}
+\begin{itemize}
+  \item \textbf{Etapa elemental:} ocurre en un choque; su \textbf{molecularidad} (uni-, bi-, termolecular) coincide con su orden.
+  \item \textbf{Intermedio de reacción:} se \emph{produce} en una etapa y se \emph{consume} en otra posterior; no aparece en la global.
+  \item \textbf{Catalizador:} se \emph{consume} al principio y se \emph{regenera} después; tampoco aparece en la global.
+  \item \textbf{Etapa determinante:} es la \textbf{etapa más lenta}; dicta la ley de velocidad global.
+\end{itemize}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.41\linewidth}
+\vspace{0pt}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=6.6cm, height=4.0cm,
+  xmin=0, xmax=10, ymin=0, ymax=10,
+  axis lines=left,
+  xlabel={\scriptsize Avance}, ylabel={\scriptsize $E_p$},
+  xtick=\empty, ytick=\empty,
+  title={\tiny \textbf{Mecanismo en 2 etapas (1.\textsuperscript{a} lenta, 2.\textsuperscript{a} rápida)}},
+  title style={yshift=-4pt}
+]
+\addplot[mainblue, very thick, smooth] coordinates {
+  (0.4, 4.2) (1.6, 4.2) (3.2, 8.8) (4.9, 5.2) (6.5, 6.8) (8.1, 2.2) (9.5, 2.2)
+};
+\node[font=\tiny\bfseries] at (axis cs:1.0, 4.7) {$R$};
+\node[font=\tiny\bfseries, alertred] at (axis cs:3.2, 9.4) {$\ddagger_1$ (lenta)};
+\node[font=\tiny\bfseries, tipgreen!80!black] at (axis cs:4.9, 4.4) {Intermedio};
+\node[font=\tiny\bfseries] at (axis cs:6.5, 7.4) {$\ddagger_2$ (rápida)};
+\node[font=\tiny\bfseries] at (axis cs:8.8, 2.7) {$P$};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}
+
+\begin{ejemplobox}{Ejemplo 6 (Resuelto): Mecanismo estándar y variante con equilibrio rápido (CEU)}
+\small
+\textbf{Parte A (Estándar):} Etapa 1 (lenta): $\mathrm{H_2O_2} + \mathrm{I^-} \rightarrow \mathrm{H_2O} + \mathrm{IO^-}$; $\;$Etapa 2 (rápida): $\mathrm{H_2O_2} + \mathrm{IO^-} \rightarrow \mathrm{H_2O} + \mathrm{O_2} + \mathrm{I^-}$.\\
+Global: $2\,\mathrm{H_2O_2} \rightarrow 2\,\mathrm{H_2O} + \mathrm{O_2}$. $\;\mathrm{IO^-}$ = \textbf{intermedio}; $\;\mathrm{I^-}$ = \textbf{catalizador}. Ley (etapa lenta): $\mathbf{v = k_1\,[\mathrm{H_2O_2}][\mathrm{I^-}]}$.
+
+\textbf{Parte B (Ampliación CEU sin estado estacionario):} Etapa 1 (equilibrio rápido): $\mathrm{NO} + \mathrm{Br_2} \rightleftharpoons \mathrm{NOBr_2}$; $\;$Etapa 2 (lenta): $\mathrm{NOBr_2} + \mathrm{NO} \rightarrow 2\,\mathrm{NOBr}$.\\
+De la etapa lenta: $v = k_2\,[\mathrm{NOBr_2}][\mathrm{NO}]$. Sustituimos el intermedio usando $K_c = \dfrac{[\mathrm{NOBr_2}]}{[\mathrm{NO}][\mathrm{Br_2}]} \implies [\mathrm{NOBr_2}] = K_c[\mathrm{NO}][\mathrm{Br_2}]$:
+\[
+v = k_2\,K_c\,[\mathrm{NO}]^2[\mathrm{Br_2}] = k_{\text{obs}}\,[\mathrm{NO}]^2[\mathrm{Br_2}]
+\]
+\end{ejemplobox}
+
+% ==============================================================================
+\section{Ampliación CEU: Leyes Integradas y Vida Media ($t_{1/2}$) sin Integrales}
+% ==============================================================================
+
+Si el colegio incluye cinética integrada en sus exámenes internos, se enseña como \textbf{tabla cerrada + reconocimiento de rectas + sustitución algebraica de $[A] = [A]_0/2$ para $t_{1/2}$}, nunca integrando:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.65}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}c l X c c l@{}}
+\toprule
+\textbf{Orden} & \textbf{Ley diferencial} & \textbf{Ecuación integrada (fórmula)} & \textbf{Recta vs. $t$} & \textbf{Pendiente} & \textbf{Vida media ($t_{1/2}$)} \\
+\midrule
+$0$ & $v = k$ & $[A]_t = [A]_0 - k\,t$ & $[A]_t$ & $-k$ & $t_{1/2} = \dfrac{[A]_0}{2k}$ \\[4pt]
+$1$ & $v = k[A]$ & $\ln[A]_t = \ln[A]_0 - k\,t \;\Leftrightarrow\; [A]_t = [A]_0\,e^{-kt}$ & $\ln[A]_t$ & $-k$ & $t_{1/2} = \dfrac{\ln 2}{k} \approx \dfrac{0{,}693}{k}$ (cte.) \\[4pt]
+$2$ & $v = k[A]^2$ & $\dfrac{1}{[A]_t} = \dfrac{1}{[A]_0} + k\,t$ & $\dfrac{1}{[A]_t}$ & $+k$ & $t_{1/2} = \dfrac{1}{k\,[A]_0}$ \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\begin{ejemplobox}{Ejemplo 7 (Resuelto): Primer orden y vida media}
+\small
+Para $2\,\mathrm{N_2O_5(g)} \rightarrow 4\,\mathrm{NO_2(g)} + \mathrm{O_2(g)}$ (orden 1) con $k = 5{,}0\times 10^{-4}\text{ s}^{-1}$ y $[\mathrm{N_2O_5}]_0 = 0{,}40\text{ M}$:
+\begin{itemize}
+  \item \textbf{a) Vida media:} $t_{1/2} = \dfrac{\ln 2}{5{,}0\times 10^{-4}} \approx \mathbf{1386\text{ s}}\;(\approx 23{,}1\text{ min})$.
+  \item \textbf{b) A los $20\text{ min} = 1200\text{ s}$:} $[\mathrm{N_2O_5}] = 0{,}40 \cdot e^{-5{,}0\times 10^{-4}\cdot 1200} = 0{,}40 \cdot e^{-0{,}60} \approx \mathbf{0{,}220\text{ M}}$.
+  \item \textbf{c) Tiempo para que quede el $12{,}5\%$ ($1/8$):} Por mitades sucesivas ($1 \to \frac{1}{2} \to \frac{1}{4} \to \frac{1}{8}$): $t = 3\,t_{1/2} \approx \mathbf{4159\text{ s}}$.
+\end{itemize}
+\end{ejemplobox}
+
+% ==============================================================================
+\section{Los 10 Errores Mortales en PAU Madrid y Cuestiones Modelo V/F}
+% ==============================================================================
+
+\begin{trampabox}{Los 10 fallos que más puntos cuestan en Madrid}
+\small
+\begin{multicols}{2}
+\begin{enumerate}
+  \item Igualar órdenes a coeficientes estequiométricos sin ser reacción elemental.
+  \item Olvidar dividir por el coeficiente al hallar $v$ global desde $\Delta[X]/\Delta t$.
+  \item Usar moles en vez de $\text{mol}/\text{L}$ cuando dan $V$.
+  \item Omitir unidades de $k$ o poner siempre $\text{s}^{-1}$.
+  \item Decir que $k$ varía al cambiar $[A]$ o el volumen $V$.
+  \item Meter $T$ en ${}^\circ\text{C}$ o $E_a$ en $\text{kJ}$ en Arrhenius.
+  \item Afirmar que un catalizador altera $\Delta H$ o $K_c$.
+  \item Explicar el efecto de $T$ solo diciendo «chocan más rápido» sin citar $E \ge E_a$.
+  \item Incluir productos o intermedios en la ley de velocidad.
+  \item Confundir $k$ (cinética) con $K_c$ (equilibrio).
+\end{enumerate}
+\end{multicols}
+\end{trampabox}
+
+\textbf{Respuestas modelo rápidas (Verdadero / Falso típico PAU Madrid):}
+\begin{itemize}
+  \item \textbf{«En $A + 2B \to C$, el orden total es siempre 3.»} \emph{Falso:} los órdenes son experimentales y solo coinciden con la estequiometría si la reacción es elemental.
+  \item \textbf{«Un catalizador desplaza el equilibrio hacia los productos.»} \emph{Falso:} disminuye $E_a$ directa e inversa por igual; acelera ambos sentidos sin modificar $\Delta H$, $K_c$ ni el rendimiento final.
+  \item \textbf{«Toda reacción exotérmica es rápida.»} \emph{Falso:} $\Delta H < 0$ es un criterio termodinámico; la velocidad depende de $E_a$ (criterio cinético).
+  \item \textbf{«Reducir el volumen en gases a $T$ constante aumenta $k$.»} \emph{Falso:} aumenta las concentraciones y $v$, pero $k$ solo depende de $T$ y de los catalizadores.
+  \item \textbf{«Al bajar $T$, disminuye $k$.»} \emph{Verdadero:} en $k = A\,e^{-E_a/(RT)}$, si $T\downarrow \Rightarrow E_a/(RT)\uparrow \Rightarrow -E_a/(RT)$ es más negativo $\Rightarrow k\downarrow \Rightarrow v\downarrow$.
+  \item \textbf{«Las unidades de $k$ son siempre $\text{s}^{-1}$.»} \emph{Falso:} dependen del orden total $n$ ($\text{mol}^{1-n}\cdot\text{L}^{n-1}\cdot\text{s}^{-1}$); solo son $\text{s}^{-1}$ si $n = 1$.
+  \item \textbf{«Al duplicar la concentración de un reactivo, siempre se duplica $v$.»} \emph{Falso:} solo ocurre si el orden parcial respecto a ese reactivo es $1$; si es $0$, no cambia, y si es $2$, se cuadruplica.
+\end{itemize}
+
+\subsection*{Guion sugerido para una clase de 90 minutos}
+\begin{center}
+\renewcommand{\arraystretch}{1.22}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}l c X X@{}}
+\toprule
+\textbf{Bloque} & \textbf{Tiempo} & \textbf{Objetivo clave} & \textbf{Práctica recomendada} \\
+\midrule
+1. Velocidad y estequiometría & 15 min & Distinguir $v_{\text{reacción}}$ de $v_{\text{especie}}$ y pasar moles a molaridad. & Ejemplo 1 + lectura de gráfica $[R](t)$. \\
+2. Ley de velocidad y tablas & 25 min & Tablas por cocientes (sin integrales), unidades de $k$ y cambios de $V$. & Ejemplo 2 (guiado) + Ejemplo 3 (solo). \\
+3. Perfiles y catalizadores & 20 min & Diagramas exo/endo, $\Delta H = E_{a,\text{dir}} - E_{a,\text{inv}}$ y $k$ vs. $K_c$. & Ejemplo 4 + 4 preguntas V/F orales. \\
+4. Arrhenius y temperatura & 15 min & Maxwell-Boltzmann, cadena lógica y paso obligado a $\text{K}$ y $\text{J/mol}$. & Ejemplo 5 con calculadora. \\
+5. Mecanismos (+ CEU) & 15 min & Etapa lenta, intermedio vs. catalizador; $t_{1/2}$ solo si lo da en clase. & Ejemplo 6 (y Ejemplo 7 si aplica). \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\end{document}
