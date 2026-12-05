@@ -1677,3 +1677,9 @@ NOTA (05/12/2026 - 01:45):
   * [05/12/2026 01:43]: "Que es la cinetica? Esk te faltan muchas cosas de introduccion para decir al empezar la clase e introducir el tema"
 - Acciones y respuesta: Añadida nueva Sección 1 ("Introducción de Apertura: ¿Qué es la Cinética Química?") en `apuntes_cinetica_quimica_2bach_pau_madrid.md`, `.tex` y `.pdf` (ahora 7 páginas A4) con guion oral de los primeros 5 minutos, tabla comparativa Termodinámica vs. Cinética ($2\,\mathrm{H_2}+\mathrm{O_2}$), ejemplos cotidianos y las 4 metas del tema; además desglosados los 6 factores clásicos (separando Presión en gases y añadiendo nota de Luz/Radiación) y ejemplos en Naturaleza de los reactivos.
 ================================================================================
+
+NOTA (05/12/2026 - 02:12):
+- Prompts literales del usuario:
+  * [05/12/2026 02:12]: "la cinetica quimica es solo para reacciones irreversibles, no? O al menos la de segundo"
+- Respuesta: Aclaración doble para 2.º Bachillerato: (1) en los cálculos numéricos (leyes integradas y método de las velocidades iniciales) sí se trabaja como si fuera irreversible —en leyes integradas $[A]\to 0$ sin término inverso, y en tablas de velocidades iniciales se mide en $t\approx 0$ cuando aún no hay productos y $v_{\text{inv}}=0$—; (2) en la parte conceptual y de perfiles energéticos sí se tratan reacciones reversibles ($E_{a,\text{dir}}$ vs. $E_{a,\text{inv}}$, equilibrio dinámico cuando $v_{\text{dir}}=v_{\text{inv}}$ y efecto del catalizador en ambos sentidos sin alterar $K_c$).
+================================================================================
