@@ -1653,3 +1653,9 @@ NOTA (05/12/2026 - 01:38):
   * [05/12/2026 01:38]: "De cuantos años hablamos? Por ejemplo hasta tener mitad agua mitad el resto de cosas"
 - Respuesta: Explicación de la escala temporal para $2\,\mathrm{H_2(g)} + \mathrm{O_2(g)} \to 2\,\mathrm{H_2O(l)}$ a temperatura ambiente sin catalizador ni iniciador: en la literatura cinética su vida media efectiva supera los miles de millones de años ($> 10^{10}$ años, comparable o superior a la edad del universo), junto con una estimación ilustrativa mediante Arrhenius a $298\text{ K}$ ($RT \approx 2{,}48\text{ kJ/mol}$, factor $e^{-E_a/(RT)}$ despreciable frente a barreras térmicas de iniciación $> 200\text{ kJ/mol}$, dando órdenes $\gg 10^{10}$ años para la vía homogénea pura en fase gas).
 ================================================================================
+
+NOTA (05/12/2026 - 01:39):
+- Prompts literales del usuario:
+  * [05/12/2026 01:39]: "Si la velocidad depende del camino, por que un catalizador no la varia?"
+- Respuesta: Aclaración directa de la premisa: un catalizador SÍ varía (acelera) la velocidad de reacción y la constante cinética $k$ precisamente porque abre un camino/mecanismo alternativo con menor $E_a$; lo que NO varía es $\Delta H$, $\Delta G$ ni $K_c$ (magnitudes de estado/equilibrio independientes del camino). Matiz adicional sobre el equilibrio dinámico: en equilibrio aumenta por igual $v_{\text{dir}}$ y $v_{\text{inv}}$, por lo que $v_{\text{neta}} = v_{\text{dir}} - v_{\text{inv}} = 0$ no se altera ni desplaza el equilibrio.
+================================================================================
