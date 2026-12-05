@@ -1623,3 +1623,9 @@ NOTA (05/12/2026 - 01:26):
   * [05/12/2026 01:26]: "y cuando piden ordenes y tal solo es con un reactivo, no?"
 - Respuesta: Distinción clave entre dos casos: (1) para las leyes integradas y vida media ($t_{1/2}$), en 2.º Bachillerato sí se trabaja exclusivamente con un solo reactivo ($A \to \text{Productos}$); (2) para hallar órdenes parciales y totales mediante tablas de velocidades iniciales (el ejercicio estrella de PAU Madrid), lo habitual son 2 reactivos ($v = k[A]^\alpha[B]^\beta$) o incluso 3 (con alguno de orden 0), al igual que al deducir la ley desde la etapa lenta de un mecanismo o el orden total desde las unidades de $k$.
 ================================================================================
+
+NOTA (05/12/2026 - 01:31):
+- Prompts literales del usuario:
+  * [05/12/2026 01:31]: "Que pasaria en el primer aso si hay varios? Se forma una EDO o qué pasa"
+- Respuesta: Explicación matemática de qué ocurre al integrar con varios reactivos: en una reacción única ($aA + bB \to P$) no aparece un sistema acoplado porque la estequiometría liga las concentraciones mediante el avance $x(t)$ ($[A]=[A]_0-ax$, $[B]=[B]_0-bx$), quedando una sola EDO separable $\frac{dx}{dt}=k([A]_0-ax)^\alpha([B]_0-bx)^\beta$; para $v=k[A][B]$ ($a=b=1$) si $[A]_0=[B]_0$ colapsa a orden 2 simple y si $[A]_0 \neq [B]_0$ se integra por fracciones simples dando $\frac{1}{[B]_0-[A]_0}\ln\frac{[A]_0[B]_t}{[B]_0[A]_t}=kt$; además del método experimental de pseudo-orden ($[B]_0 \gg [A]_0$) y el caso de reacciones consecutivas/reversibles donde sí aparece un sistema de EDOs acopladas (todo ello de nivel universitario, fuera de 2.º Bachillerato).
+================================================================================
