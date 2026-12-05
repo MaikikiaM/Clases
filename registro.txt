@@ -1647,3 +1647,9 @@ NOTA (05/12/2026 - 01:37):
   * [05/12/2026 01:37]: "pregunta: Dame un ejemplo de una reaccion espontanea que no sea inemdiata. Quiero la del agua pero no me acuerdo como era"
 - Respuesta: Ejemplo clásico de 2.º Bachillerato: la formación del agua líquida $2\,\mathrm{H_2(g)} + \mathrm{O_2(g)} \rightarrow 2\,\mathrm{H_2O(l)}$ ($\Delta H^\circ \approx -571{,}6\text{ kJ} < 0$, $\Delta G^\circ < 0$, espontánea termodinámicamente a temperatura ambiente pero cinéticamente bloqueada por su elevada $E_a$ al tener que romper enlaces covalentes fuertes $\mathrm{H-H}$ y $\mathrm{O=O}$, desbloqueándose con una chispa o catalizador de platino/paladio), más mención breve al agua oxigenada $2\,\mathrm{H_2O_2(ac)} \rightarrow 2\,\mathrm{H_2O(l)} + \mathrm{O_2(g)}$.
 ================================================================================
+
+NOTA (05/12/2026 - 01:38):
+- Prompts literales del usuario:
+  * [05/12/2026 01:38]: "De cuantos años hablamos? Por ejemplo hasta tener mitad agua mitad el resto de cosas"
+- Respuesta: Explicación de la escala temporal para $2\,\mathrm{H_2(g)} + \mathrm{O_2(g)} \to 2\,\mathrm{H_2O(l)}$ a temperatura ambiente sin catalizador ni iniciador: en la literatura cinética su vida media efectiva supera los miles de millones de años ($> 10^{10}$ años, comparable o superior a la edad del universo), junto con una estimación ilustrativa mediante Arrhenius a $298\text{ K}$ ($RT \approx 2{,}48\text{ kJ/mol}$, factor $e^{-E_a/(RT)}$ despreciable frente a barreras térmicas de iniciación $> 200\text{ kJ/mol}$, dando órdenes $\gg 10^{10}$ años para la vía homogénea pura en fase gas).
+================================================================================
