@@ -1611,3 +1611,9 @@ NOTA (05/12/2026 - 01:14):
   * [05/12/2026 01:14]: "a mi esto me queda como ln(k1/k2) = Ea/R*(1/T2-1/T1)" [con captura del cuadro de Arrhenius]
 - Respuesta: Confirmación de que ambas formas son algebraicamente idénticas (multiplicar ambos miembros por $-1$, ya que $\ln(k_2/k_1) = -\ln(k_1/k_2)$ y $\frac{1}{T_1}-\frac{1}{T_2} = -\left(\frac{1}{T_2}-\frac{1}{T_1}\right)$), deducción directa restando $\ln k_1 - \ln k_2$ vs. $\ln k_2 - \ln k_1$, y motivo pedagógico de usar $k_2/k_1$ cuando $T_2 > T_1$ (ambos lados positivos para evitar errores de signo en alumnado de 2.º Bachillerato).
 ================================================================================
+
+NOTA (05/12/2026 - 01:21):
+- Prompts literales del usuario:
+  * [05/12/2026 01:21]: "pregunta, esto lo he sacado siempre por integrales pero ahora haciendo el orden 0 no me queda -kt, sino +kt" [con captura de la tabla de leyes integradas de orden 0, 1 y 2]
+- Respuesta: Explicación del origen del signo menos en la definición de velocidad de un reactivo ($v = -\frac{d[A]}{dt} = k \implies d[A] = -k\,dt \implies [A]_t = [A]_0 - kt$), comprobación física ($A$ se consume, luego $[A]_t < [A]_0$) y contraste con orden 2 (donde el signo $-$ de la primitiva de $[A]^{-2}$ cancela el $-$ de $-\frac{d[A]}{dt}$ dando $+kt$).
+================================================================================
