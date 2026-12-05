@@ -1695,3 +1695,9 @@ NOTA (05/12/2026 - 02:18):
   * [05/12/2026 02:18]: "que es la A de Arrhenious? Una cte?"
 - Respuesta: Explicación del factor preexponencial o factor de frecuencia $A$ de la ecuación de Arrhenius ($k = A\,e^{-E_a/(RT)}$): en 2.º Bachillerato se trata como constante propia de cada reacción, con las mismas unidades que $k$ (pues $e^{-E_a/(RT)}$ es adimensional), e interpretada por la teoría de colisiones como $A = p\cdot Z$ (frecuencia de choques por factor estérico/orientación adecuada; equivale al valor límite de $k$ cuando $T\to\infty$). Matiz universitario: la débil dependencia real de $Z$ con $\sqrt{T}$ (o de $T$ en Eyring) se desprecia en Bachillerato frente a la exponencial.
 ================================================================================
+
+NOTA (05/12/2026 - 02:19):
+- Prompts literales del usuario:
+  * [05/12/2026 02:19]: "y donde se tiene en cuenta la Ec? En la propia Ea?"
+- Respuesta: Aclaración conceptual: $E_a$ es la barrera fija de la reacción (no depende de $E_c$ ni de $T$); la energía cinética ($E_c$) entra a través de $RT$ en el factor de Boltzmann $e^{-E_a/(RT)}$ (pues $\overline{E_c}_{\text{,molar}} = \frac{3}{2}RT$), que representa la fracción de moléculas de la curva de Maxwell-Boltzmann con $E_c \ge E_a$ (el cociente $E_a/(RT)$ compara la altura del listón con la energía cinética térmica disponible), además de un efecto menor en $\sqrt{T}$ dentro de la frecuencia de choques $Z$.
+================================================================================
