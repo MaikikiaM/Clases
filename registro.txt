@@ -1689,3 +1689,9 @@ NOTA (05/12/2026 - 02:14):
   * [05/12/2026 02:14]: "pq no pones aqui a los catalizadores" [con captura de la lista de factores en la sección 5]
 - Acciones y respuesta: Añadido el punto `6. Catalizadores` directamente dentro de la lista numerada de factores (junto con el resumen de `5. Temperatura`) tanto en `apuntes_cinetica_quimica_2bach_pau_madrid.tex`/`.pdf` como en `.md`, manteniendo debajo el desarrollo detallado de Arrhenius/Maxwell-Boltzmann, el Ejemplo 5 y el recuadro rojo de Catalizadores vs. Equilibrio.
 ================================================================================
+
+NOTA (05/12/2026 - 02:18):
+- Prompts literales del usuario:
+  * [05/12/2026 02:18]: "que es la A de Arrhenious? Una cte?"
+- Respuesta: Explicación del factor preexponencial o factor de frecuencia $A$ de la ecuación de Arrhenius ($k = A\,e^{-E_a/(RT)}$): en 2.º Bachillerato se trata como constante propia de cada reacción, con las mismas unidades que $k$ (pues $e^{-E_a/(RT)}$ es adimensional), e interpretada por la teoría de colisiones como $A = p\cdot Z$ (frecuencia de choques por factor estérico/orientación adecuada; equivale al valor límite de $k$ cuando $T\to\infty$). Matiz universitario: la débil dependencia real de $Z$ con $\sqrt{T}$ (o de $T$ en Eyring) se desprecia en Bachillerato frente a la exponencial.
+================================================================================
