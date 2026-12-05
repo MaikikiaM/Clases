@@ -1665,3 +1665,9 @@ NOTA (05/12/2026 - 01:40):
   * [05/12/2026 01:40]: "de hecho creo recordar que cuando yo lo di eran 6 factores" [con captura de la sección 4 de los apuntes]
 - Respuesta: Explicación de la equivalencia entre los 5 bloques resumidos en los apuntes y la lista clásica de 6 factores en libros de 2.º Bachillerato en España (dependiendo de si se separa "estado físico / grado de división [superficie de contacto]", si se separa "presión en gases" de "concentración", o si se añade "luz/radiación" en reacciones fotoquímicas como $\mathrm{H_2+Cl_2}$, además del punto 5 de catalizadores que aparece en el recuadro rojo de la página siguiente).
 ================================================================================
+
+NOTA (05/12/2026 - 01:42):
+- Prompts literales del usuario:
+  * [05/12/2026 01:42]: "con naturaleza de los reactivos a que nos referimos"
+- Respuesta: Explicación docente de "naturaleza de los reactivos" para 2.º Bachillerato (tipo y fortaleza de enlaces a romper/reorganizar y complejidad estructural, lo que determina la $E_a$ intrínseca), ilustrada con tres ejemplos de aula: (1) reacciones iónicas en disolución acuosa (precipitación de $\mathrm{AgCl}$, neutralización) casi instantáneas; (2) reacciones con enlaces covalentes fuertes ($\mathrm{H_2}+\mathrm{O_2}$, $\mathrm{N_2}$, combustiones orgánicas) lentas por su alta $E_a$; (3) reactividad intrínseca entre sustancias análogas ($\mathrm{Na}$ vs $\mathrm{Fe}$ con agua, o $\mathrm{NO}+\mathrm{O_2}$ frente a $\mathrm{CO}+\mathrm{O_2}$).
+================================================================================
