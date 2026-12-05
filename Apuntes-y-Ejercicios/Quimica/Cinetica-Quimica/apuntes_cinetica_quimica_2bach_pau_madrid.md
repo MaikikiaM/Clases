@@ -253,7 +253,10 @@ En cuestiones teóricas de PAU Madrid, el alumno debe justificar **cada factor**
 2. **Estado de agregación y superficie de contacto (grado de división):** Las reacciones en fase gaseosa o disolución son más rápidas que con sólidos compactos por la movilidad de partículas. En sistemas heterogéneos, pulverizar un sólido aumenta la superficie expuesta $\implies$ aumenta la frecuencia de choques en la interfase $\implies$ aumenta $v$ (sin cambiar $k$).
 3. **Concentración de los reactivos:** Al aumentar $[A]$, hay más moléculas por unidad de volumen $\implies$ mayor frecuencia de choques eficaces $\implies$ aumenta $v$ (si $\alpha > 0$). **$k$ NO cambia.**
 4. **Presión (en sistemas gaseosos a $T$ constante):** Aumentar $P$ reduciendo el volumen $V$ comprime el gas y eleva la concentración molar ($[A] = n_A/V = P_A/(RT)$), aumentando los choques por segundo y $v$ (sin cambiar $k$). Añadir un gas inerte a $V$ constante **no cambia** las concentraciones ni $v$.
-5. **Temperatura (Ecuación de Arrhenius y Maxwell-Boltzmann):**
+5. **Temperatura (Ecuación de Arrhenius y Maxwell-Boltzmann):** al subir $T$, aumenta exponencialmente la fracción de moléculas con $E \ge E_a$, disparando $k$ y $v$ (desarrollado a continuación).
+6. **Catalizadores:** abren un mecanismo alternativo con menor $E_a$ y se recuperan químicamente inalterados; aumentan $k$ y $v$ sin alterar $\Delta H$ ni $K_c$ (desarrollado en el punto 6 inferior).
+
+### Desarrollo del factor 5: Temperatura (Maxwell-Boltzmann y Arrhenius)
    - **¿Por qué un pequeño aumento de $T$ dispara tanto la velocidad?** (No basta decir *"las moléculas se mueven más rápido"*): Al aumentar $T$, la curva de distribución de energías cinéticas de **Maxwell-Boltzmann** se ensancha y se desplaza hacia energías mayores, haciendo que **aumente exponencialmente la fracción de moléculas con energía igual o superior a $E_a$**, lo que multiplica drásticamente los choques eficaces.
    - **Ecuación de Arrhenius:**
      $$k = A \cdot e^{-\frac{E_a}{R\cdot T}}$$
@@ -284,16 +287,17 @@ En cuestiones teóricas de PAU Madrid, el alumno debe justificar **cada factor**
   $$\frac{E_a}{R\,T_1} = \frac{64\,406}{8{,}314 \times 300} = 25{,}822 \implies A = k_1\,e^{25{,}822} = 1{,}5\times 10^{-4} \cdot (1{,}639 \times 10^{11}) \approx 2{,}46 \times 10^7\text{ s}^{-1}$$
   *(Observa que $A$ tiene exactamente las mismas unidades que $k$: $\text{s}^{-1}$).*
 
-6. **Catalizadores (y su relación con el Equilibrio Químico):**
-   *(Nota: algunos temarios añaden un 7.º factor, **Luz / Radiación**, para reacciones fotoquímicas como $\text{H}_2 + \text{Cl}_2$ bajo luz UV, donde los fotones inician radicales sin subir la temperatura).*
-   - Un **catalizador** es una sustancia que aumenta la velocidad de reacción (**catalizador positivo**; si la disminuye se llama **inhibidor**) al proporcionar un **mecanismo alternativo de reacción con menor energía de activación ($E_a' < E_a$)**, recuperándose químicamente inalterado al final del proceso.
-   - **Tipos:**
-     - *Catálisis homogénea:* catalizador y reactivos en la misma fase (ej. $\text{I}^-(ac)$ con $\text{H}_2\text{O}_2(ac)$).
-     - *Catálisis heterogénea:* distinta fase (ej. catalizador sólido metálico sobre gases, actuando por adsorción superficial).
-     - *Catálisis enzimática:* catalizadores biológicos (enzimas) altamente específicos.
-   - **Comparativa Cinética vs. Equilibrio (Pregunta estrella PAU Madrid):**
-     - **SÍ modifica:** el mecanismo, $E_{a,\text{dir}}$ y $E_{a,\text{inv}}$ (bajan en igual cuantía), $k_{\text{dir}}$ y $k_{\text{inv}}$ (suben en el mismo factor), $v_{\text{dir}}$ y $v_{\text{inv}}$, y **reduce el tiempo necesario para alcanzar el equilibrio**.
-     - **NO modifica:** $\Delta H$, $\Delta S$, $\Delta G$, el carácter exotérmico/endotérmico, la espontaneidad, la **constante de equilibrio ($K_c$ o $K_p$)** ni las concentraciones/rendimiento en el equilibrio. *(Porque $K_c = k_{\text{dir}}/k_{\text{inv}}$, y ambos aumentan en la misma proporción).*
+### Desarrollo del factor 6: Catalizadores (y su relación con el Equilibrio Químico)
+
+*(Nota: algunos temarios añaden un 7.º factor, **Luz / Radiación**, para reacciones fotoquímicas como $\text{H}_2 + \text{Cl}_2$ bajo luz UV, donde los fotones inician radicales sin subir la temperatura).*
+- Un **catalizador** es una sustancia que aumenta la velocidad de reacción (**catalizador positivo**; si la disminuye se llama **inhibidor**) al proporcionar un **mecanismo alternativo de reacción con menor energía de activación ($E_a' < E_a$)**, recuperándose químicamente inalterado al final del proceso.
+- **Tipos:**
+  - *Catálisis homogénea:* catalizador y reactivos en la misma fase (ej. $\text{I}^-(ac)$ con $\text{H}_2\text{O}_2(ac)$).
+  - *Catálisis heterogénea:* distinta fase (ej. catalizador sólido metálico sobre gases, actuando por adsorción superficial).
+  - *Catálisis enzimática:* catalizadores biológicos (enzimas) altamente específicos.
+- **Comparativa Cinética vs. Equilibrio (Pregunta estrella PAU Madrid):**
+  - **SÍ modifica:** el mecanismo, $E_{a,\text{dir}}$ y $E_{a,\text{inv}}$ (bajan en igual cuantía), $k_{\text{dir}}$ y $k_{\text{inv}}$ (suben en el mismo factor), $v_{\text{dir}}$ y $v_{\text{inv}}$, y **reduce el tiempo necesario para alcanzar el equilibrio**.
+  - **NO modifica:** $\Delta H$, $\Delta S$, $\Delta G$, el carácter exotérmico/endotérmico, la espontaneidad, la **constante de equilibrio ($K_c$ o $K_p$)** ni las concentraciones/rendimiento en el equilibrio. *(Porque $K_c = k_{\text{dir}}/k_{\text{inv}}$, y ambos aumentan en la misma proporción).*
 
 ---
 

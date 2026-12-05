@@ -1683,3 +1683,9 @@ NOTA (05/12/2026 - 02:12):
   * [05/12/2026 02:12]: "la cinetica quimica es solo para reacciones irreversibles, no? O al menos la de segundo"
 - Respuesta: Aclaración doble para 2.º Bachillerato: (1) en los cálculos numéricos (leyes integradas y método de las velocidades iniciales) sí se trabaja como si fuera irreversible —en leyes integradas $[A]\to 0$ sin término inverso, y en tablas de velocidades iniciales se mide en $t\approx 0$ cuando aún no hay productos y $v_{\text{inv}}=0$—; (2) en la parte conceptual y de perfiles energéticos sí se tratan reacciones reversibles ($E_{a,\text{dir}}$ vs. $E_{a,\text{inv}}$, equilibrio dinámico cuando $v_{\text{dir}}=v_{\text{inv}}$ y efecto del catalizador en ambos sentidos sin alterar $K_c$).
 ================================================================================
+
+NOTA (05/12/2026 - 02:14):
+- Prompts literales del usuario:
+  * [05/12/2026 02:14]: "pq no pones aqui a los catalizadores" [con captura de la lista de factores en la sección 5]
+- Acciones y respuesta: Añadido el punto `6. Catalizadores` directamente dentro de la lista numerada de factores (junto con el resumen de `5. Temperatura`) tanto en `apuntes_cinetica_quimica_2bach_pau_madrid.tex`/`.pdf` como en `.md`, manteniendo debajo el desarrollo detallado de Arrhenius/Maxwell-Boltzmann, el Ejemplo 5 y el recuadro rojo de Catalizadores vs. Equilibrio.
+================================================================================
