@@ -1659,3 +1659,9 @@ NOTA (05/12/2026 - 01:39):
   * [05/12/2026 01:39]: "Si la velocidad depende del camino, por que un catalizador no la varia?"
 - Respuesta: Aclaración directa de la premisa: un catalizador SÍ varía (acelera) la velocidad de reacción y la constante cinética $k$ precisamente porque abre un camino/mecanismo alternativo con menor $E_a$; lo que NO varía es $\Delta H$, $\Delta G$ ni $K_c$ (magnitudes de estado/equilibrio independientes del camino). Matiz adicional sobre el equilibrio dinámico: en equilibrio aumenta por igual $v_{\text{dir}}$ y $v_{\text{inv}}$, por lo que $v_{\text{neta}} = v_{\text{dir}} - v_{\text{inv}} = 0$ no se altera ni desplaza el equilibrio.
 ================================================================================
+
+NOTA (05/12/2026 - 01:40):
+- Prompts literales del usuario:
+  * [05/12/2026 01:40]: "de hecho creo recordar que cuando yo lo di eran 6 factores" [con captura de la sección 4 de los apuntes]
+- Respuesta: Explicación de la equivalencia entre los 5 bloques resumidos en los apuntes y la lista clásica de 6 factores en libros de 2.º Bachillerato en España (dependiendo de si se separa "estado físico / grado de división [superficie de contacto]", si se separa "presión en gases" de "concentración", o si se añade "luz/radiación" en reacciones fotoquímicas como $\mathrm{H_2+Cl_2}$, además del punto 5 de catalizadores que aparece en el recuadro rojo de la página siguiente).
+================================================================================
