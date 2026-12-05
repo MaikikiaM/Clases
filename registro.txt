@@ -1617,3 +1617,9 @@ NOTA (05/12/2026 - 01:21):
   * [05/12/2026 01:21]: "pregunta, esto lo he sacado siempre por integrales pero ahora haciendo el orden 0 no me queda -kt, sino +kt" [con captura de la tabla de leyes integradas de orden 0, 1 y 2]
 - Respuesta: Explicación del origen del signo menos en la definición de velocidad de un reactivo ($v = -\frac{d[A]}{dt} = k \implies d[A] = -k\,dt \implies [A]_t = [A]_0 - kt$), comprobación física ($A$ se consume, luego $[A]_t < [A]_0$) y contraste con orden 2 (donde el signo $-$ de la primitiva de $[A]^{-2}$ cancela el $-$ de $-\frac{d[A]}{dt}$ dando $+kt$).
 ================================================================================
+
+NOTA (05/12/2026 - 01:26):
+- Prompts literales del usuario:
+  * [05/12/2026 01:26]: "y cuando piden ordenes y tal solo es con un reactivo, no?"
+- Respuesta: Distinción clave entre dos casos: (1) para las leyes integradas y vida media ($t_{1/2}$), en 2.º Bachillerato sí se trabaja exclusivamente con un solo reactivo ($A \to \text{Productos}$); (2) para hallar órdenes parciales y totales mediante tablas de velocidades iniciales (el ejercicio estrella de PAU Madrid), lo habitual son 2 reactivos ($v = k[A]^\alpha[B]^\beta$) o incluso 3 (con alguno de orden 0), al igual que al deducir la ley desde la etapa lenta de un mecanismo o el orden total desde las unidades de $k$.
+================================================================================
