@@ -1641,3 +1641,9 @@ NOTA (05/12/2026 - 01:36):
   * [05/12/2026 01:36]: "delta de H no varia con un catalizador?"
 - Respuesta: Confirmación rotunda de que $\Delta H$ no varía nunca al añadir un catalizador, justificada por dos vías: (1) $\Delta H = H_{\text{productos}} - H_{\text{reactivos}}$ es función de estado y el catalizador no altera ni reactivos ni productos; (2) el catalizador reduce $E_{a,\text{dir}}$ y $E_{a,\text{inv}}$ en la misma cuantía $\delta E$, por lo que $\Delta H' = E'_{a,\text{dir}} - E'_{a,\text{inv}} = \Delta H$ permanece idéntica (al igual que $\Delta S$, $\Delta G$ y $K_c$).
 ================================================================================
+
+NOTA (05/12/2026 - 01:37):
+- Prompts literales del usuario:
+  * [05/12/2026 01:37]: "pregunta: Dame un ejemplo de una reaccion espontanea que no sea inemdiata. Quiero la del agua pero no me acuerdo como era"
+- Respuesta: Ejemplo clásico de 2.º Bachillerato: la formación del agua líquida $2\,\mathrm{H_2(g)} + \mathrm{O_2(g)} \rightarrow 2\,\mathrm{H_2O(l)}$ ($\Delta H^\circ \approx -571{,}6\text{ kJ} < 0$, $\Delta G^\circ < 0$, espontánea termodinámicamente a temperatura ambiente pero cinéticamente bloqueada por su elevada $E_a$ al tener que romper enlaces covalentes fuertes $\mathrm{H-H}$ y $\mathrm{O=O}$, desbloqueándose con una chispa o catalizador de platino/paladio), más mención breve al agua oxigenada $2\,\mathrm{H_2O_2(ac)} \rightarrow 2\,\mathrm{H_2O(l)} + \mathrm{O_2(g)}$.
+================================================================================
