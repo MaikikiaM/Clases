@@ -1635,3 +1635,9 @@ NOTA (05/12/2026 - 01:35):
   * [05/12/2026 01:35]: "Con cinetica viene Hess o no?"
 - Respuesta: Aclaración de que la Ley de Hess no pertenece a Cinética sino a Termoquímica (tema previo/separado dentro del bloque de Reacciones Químicas de 2.º Bachillerato PAU Madrid y CEU), aunque en exámenes PAU pueden aparecer apartados mixtos donde $\Delta H$ (calculado por Hess/formación/enlaces) enlaza con el perfil energético cinético ($\Delta H = E_{a,\text{dir}} - E_{a,\text{inv}}$) y el contraste conceptual: $\Delta H$ es función de estado (no depende del camino ni del catalizador), mientras que $E_a$ y $v$ sí dependen del camino.
 ================================================================================
+
+NOTA (05/12/2026 - 01:36):
+- Prompts literales del usuario:
+  * [05/12/2026 01:36]: "delta de H no varia con un catalizador?"
+- Respuesta: Confirmación rotunda de que $\Delta H$ no varía nunca al añadir un catalizador, justificada por dos vías: (1) $\Delta H = H_{\text{productos}} - H_{\text{reactivos}}$ es función de estado y el catalizador no altera ni reactivos ni productos; (2) el catalizador reduce $E_{a,\text{dir}}$ y $E_{a,\text{inv}}$ en la misma cuantía $\delta E$, por lo que $\Delta H' = E'_{a,\text{dir}} - E'_{a,\text{inv}} = \Delta H$ permanece idéntica (al igual que $\Delta S$, $\Delta G$ y $K_c$).
+================================================================================
