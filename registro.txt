@@ -1671,3 +1671,9 @@ NOTA (05/12/2026 - 01:42):
   * [05/12/2026 01:42]: "con naturaleza de los reactivos a que nos referimos"
 - Respuesta: Explicación docente de "naturaleza de los reactivos" para 2.º Bachillerato (tipo y fortaleza de enlaces a romper/reorganizar y complejidad estructural, lo que determina la $E_a$ intrínseca), ilustrada con tres ejemplos de aula: (1) reacciones iónicas en disolución acuosa (precipitación de $\mathrm{AgCl}$, neutralización) casi instantáneas; (2) reacciones con enlaces covalentes fuertes ($\mathrm{H_2}+\mathrm{O_2}$, $\mathrm{N_2}$, combustiones orgánicas) lentas por su alta $E_a$; (3) reactividad intrínseca entre sustancias análogas ($\mathrm{Na}$ vs $\mathrm{Fe}$ con agua, o $\mathrm{NO}+\mathrm{O_2}$ frente a $\mathrm{CO}+\mathrm{O_2}$).
 ================================================================================
+
+NOTA (05/12/2026 - 01:45):
+- Prompts literales del usuario:
+  * [05/12/2026 01:43]: "Que es la cinetica? Esk te faltan muchas cosas de introduccion para decir al empezar la clase e introducir el tema"
+- Acciones y respuesta: Añadida nueva Sección 1 ("Introducción de Apertura: ¿Qué es la Cinética Química?") en `apuntes_cinetica_quimica_2bach_pau_madrid.md`, `.tex` y `.pdf` (ahora 7 páginas A4) con guion oral de los primeros 5 minutos, tabla comparativa Termodinámica vs. Cinética ($2\,\mathrm{H_2}+\mathrm{O_2}$), ejemplos cotidianos y las 4 metas del tema; además desglosados los 6 factores clásicos (separando Presión en gases y añadiendo nota de Luz/Radiación) y ejemplos en Naturaleza de los reactivos.
+================================================================================

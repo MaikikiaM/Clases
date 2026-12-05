@@ -31,9 +31,35 @@ El mayor riesgo cuando un profesor domina la cinética universitaria es **automa
 
 ---
 
-## 1. Velocidad de Reacción: Definición, Estequiometría y Gráficas
+## 1. Introducción de Apertura: ¿Qué es la Cinética Química?
 
-### 1.1. Definición física y unidades
+> **Cómo abrir la clase en los primeros 5 minutos (guion oral para el alumno):**
+> *"Hasta ahora, con la Termoquímica sabías si una reacción **puede** ocurrir ($\Delta G < 0$) y con el Equilibrio sabrás **hasta dónde** llega ($K_c$). Pero ninguna de esas dos cosas te dice **cuánto tarda**. Ahí entra la **Cinética Química**: es la parte de la química que estudia la **velocidad** de las reacciones químicas, los **factores** que la aceleran o frenan y el **mecanismo** (los pasos intermedios) por el que los reactivos se transforman en productos."*
+
+### 1.1. Termodinámica vs. Cinética (La idea que engancha al alumno)
+
+| Pregunta que responde | Termodinámica ($\Delta H, \Delta S, \Delta G$) | Cinética Química ($v, k, E_a$) |
+| :--- | :--- | :--- |
+| **¿Qué pregunta contesta?** | *¿Es posible / espontánea la reacción?* | *¿Con qué rapidez ocurre y por qué camino?* |
+| **¿De qué depende?** | Solo del estado inicial y final (**función de estado**) | Del **camino / mecanismo** (barrera $E_a$, choques, $T$, catalizador) |
+| **Ejemplo estrella en clase** | $2\,\text{H}_2(g) + \text{O}_2(g) \to 2\,\text{H}_2\text{O}(l)$: $\Delta G^\circ < 0$, $\Delta H^\circ \approx -571{,}6\text{ kJ}$ (**muy espontánea**) | A $25\,^\circ\text{C}$ sin chispa ni catalizador tarda **miles de millones de años** (**cinéticamente bloqueada** por una $E_a$ muy alta) |
+
+### 1.2. Ejemplos cotidianos para conectar con el tema
+- **Reacciones rapidísimas:** neutralización ácido-base fuerte, precipitación de $\text{AgCl}$, combustión tras chispa.
+- **Reacciones muy lentas (pero espontáneas):** oxidación del hierro a la intemperie, mezcla $\text{H}_2 + \text{O}_2$ en frío, conversión de diamante en grafito.
+- **Cómo manipulamos la velocidad en la vida diaria:** metemos comida en la nevera ($T\downarrow \Rightarrow v\downarrow$ para frenar la descomposición), cocinamos en olla a presión ($T\uparrow \Rightarrow v\uparrow$), usamos convertidores catalíticos en coches o enzimas en la digestión (catalizadores).
+
+### 1.3. Qué 4 preguntas vamos a saber resolver al terminar el tema
+1. **Medir y relacionar velocidades** entre reactivos y productos con la estequiometría.
+2. **Hallar la ecuación de velocidad y el orden** a partir de tablas experimentales (sin integrales).
+3. **Explicar qué controla la velocidad** (teoría de colisiones, perfiles energéticos $E_a$, Arrhenius y catalizadores).
+4. **Identificar el mecanismo** (etapa lenta, intermedios y catalizador) y, si tu colegio lo amplía, usar las **leyes integradas** como fórmula cerrada.
+
+---
+
+## 2. Velocidad de Reacción: Definición, Estequiometría y Gráficas
+
+### 2.1. Definición física y unidades
 
 La **velocidad de reacción** mide la rapidez con la que desaparecen los reactivos o aparecen los productos por unidad de tiempo. En disoluciones o gases se expresa en variación de **concentración molar** ($\text{mol}\cdot\text{L}^{-1}$ o $\text{M}$) frente al tiempo:
 
@@ -41,7 +67,7 @@ $$\text{Unidades de } v = \frac{\text{mol}\cdot\text{L}^{-1}}{\text{s}} = \text{
 
 > **Regla de convenio:** La velocidad de reacción es **siempre positiva** ($v > 0$). Como la concentración de un reactivo disminuye con el tiempo ($\Delta[R] < 0$), siempre se antepone un **signo menos** delante de la variación de los reactivos.
 
-### 1.2. Velocidad media ($\bar{v}$) frente a velocidad instantánea ($v$)
+### 2.2. Velocidad media ($\bar{v}$) frente a velocidad instantánea ($v$)
 
 Para una reacción general ajustada:
 $$a\,A + b\,B \longrightarrow c\,C + d\,D$$
@@ -55,7 +81,7 @@ $$a\,A + b\,B \longrightarrow c\,C + d\,D$$
    Geométricamente, es el valor absoluto de la **pendiente de la recta tangente** a la curva $[X](t)$ en el instante $t$ (dividida por el coeficiente estequiométrico).
    - **Qué debe notar el alumno en las curvas $[X](t)$:** Al principio la pendiente es máxima (máxima concentración de reactivos $\implies$ máxima velocidad). Conforme avanza la reacción, los reactivos se consumen y la curva se va aplanando hasta hacerse horizontal cuando se agota el reactivo limitante (o al alcanzar el equilibrio).
 
-### 1.3. Distinción CRÍTICA en PAU Madrid: $v_{\text{reacción}}$ vs. $v_{\text{sustancia}}$
+### 2.3. Distinción CRÍTICA en PAU Madrid: $v_{\text{reacción}}$ vs. $v_{\text{sustancia}}$
 
 Muchos alumnos fallan el apartado (a) por confundir estas dos magnitudes:
 - **Velocidad de desaparición de $A$:** $v_{\text{des}}(A) = -\frac{\Delta[A]}{\Delta t} = a\cdot v$
@@ -81,9 +107,9 @@ Muchos alumnos fallan el apartado (a) por confundir estas dos magnitudes:
 
 ---
 
-## 2. Ecuación de Velocidad, Órdenes de Reacción y Unidades de $k$
+## 3. Ecuación de Velocidad, Órdenes de Reacción y Unidades de $k$
 
-### 2.1. La Ley Diferencial de Velocidad
+### 3.1. La Ley Diferencial de Velocidad
 
 Para una reacción $a\,A + b\,B \rightarrow \text{Productos}$, la **ecuación de velocidad** (o ley cinética) tiene la forma experimental:
 
@@ -99,7 +125,7 @@ $$v = k \cdot [A]^\alpha \cdot [B]^\beta$$
 
 > **Regla de oro PAU Madrid:** Los órdenes parciales $\alpha, \beta$ **se determinan experimentalmente** y **NO tienen por qué coincidir** con los coeficientes estequiométricos $a, b$. Solo coinciden si el enunciado indica explícitamente que la reacción es **elemental** (ocurre en una única etapa).
 
-### 2.2. Deducción de las unidades de $k$ (¡No memorizar sin entender!)
+### 3.2. Deducción de las unidades de $k$ (¡No memorizar sin entender!)
 
 Siempre se despeja $k$ de la ecuación de velocidad y se aplica análisis dimensional:
 
@@ -114,7 +140,7 @@ $$[k] = \frac{[v]}{[C]^n} = \frac{\text{mol}\cdot\text{L}^{-1}\cdot\text{s}^{-1}
 
 **Truco de examen:** Si en una cuestión teórica te dan $k = 3{,}4\times 10^{-2}\text{ L}\cdot\text{mol}^{-1}\cdot\text{s}^{-1}$, automáticamente sabes que **el orden total de la reacción es $n = 2$**.
 
-### 2.3. Método de las Velocidades Iniciales (El ejercicio estrella de PAU Madrid)
+### 3.3. Método de las Velocidades Iniciales (El ejercicio estrella de PAU Madrid)
 
 Este método sustituye completamente a las integrales en 2.º Bachillerato. Protocolo infalible en 5 pasos:
 
@@ -180,19 +206,19 @@ Determine: a) los órdenes parciales y el orden total; b) la constante $k$ con s
 
 ---
 
-## 3. Teorías de la Reacción Química y Perfiles Energéticos
+## 4. Teorías de la Reacción Química y Perfiles Energéticos
 
-### 3.1. Teoría de Colisiones
+### 4.1. Teoría de Colisiones
 
 Para que dos moléculas reaccionen no basta con que estén en el mismo recipiente; deben chocar. Pero solo una pequeña fracción de los choques produce reacción (**choque eficaz**). Un choque es eficaz si cumple **dos requisitos simultáneos**:
 1. **Energía cinética mínima suficiente:** igual o superior a la **energía de activación ($E_a$)** para poder debilitar y romper los enlaces iniciales.
 2. **Orientación espacial adecuada:** las moléculas deben colisionar con la geometría correcta para que puedan formarse los nuevos enlaces (factor estérico).
 
-### 3.2. Teoría del Estado de Transición (Complejo Activado)
+### 4.2. Teoría del Estado de Transición (Complejo Activado)
 
 Cuando ocurre un choque eficaz, las moléculas reactivas forman transitoriamente una agrupación atómica de máxima energía e inestabilidad llamada **complejo activado** (o estado de transición, $\ddagger$), en la que los enlaces antiguos están semirrotos y los nuevos semiformados. Desde ese pico energético puede evolucionar hacia los productos (o volver a reactivos).
 
-### 3.3. Perfiles Energéticos ($E_p$ frente a Coordenada de Reacción)
+### 4.3. Perfiles Energéticos ($E_p$ frente a Coordenada de Reacción)
 
 En los diagramas energéticos de PAU Madrid hay que dominar **cinco elementos y dos relaciones**:
 1. Nivel energético de **Reactivos ($R$)** y **Productos ($P$)**.
@@ -219,16 +245,15 @@ En los diagramas energéticos de PAU Madrid hay que dominar **cinco elementos y 
 
 ---
 
-## 4. Factores que Influyen en la Velocidad de Reacción y Ecuación de Arrhenius
+## 5. Factores que Influyen en la Velocidad de Reacción y Ecuación de Arrhenius
 
-En cuestiones teóricas de PAU Madrid, el alumno debe justificar **cada factor** conectándolo con la **teoría de colisiones** y/o **Arrhenius** y aclarando explícitamente si modifica **$k$** o solo las concentraciones:
+En cuestiones teóricas de PAU Madrid, el alumno debe justificar **cada factor** conectándolo con la **teoría de colisiones** y/o **Arrhenius** y aclarando explícitamente si modifica **$k$** o solo las concentraciones. *(En los manuales clásicos de 2.º Bachillerato suelen listarse como **6 factores** separando Presión en gases de Concentración, o incluso 7 añadiendo Luz/Radiación fotoquímica)*:
 
-1. **Naturaleza de los reactivos:** Depende de la fortaleza y tipo de enlaces a romper. Las reacciones entre iones en disolución acuosa suelen ser instantáneas ($E_a$ muy baja); las reacciones que requieren romper enlaces covalentes fuertes (p. ej. $\text{N}_2$) tienen $E_a$ alta y son lentas.
-2. **Estado de agregación y superficie de contacto (reacciones heterogéneas):** Al pulverizar un sólido o disolver reactivos, aumenta el área expuesta $\implies$ aumenta el número de choques por unidad de tiempo entre fases $\implies$ aumenta $v$ (no cambia $k$).
-3. **Concentración de los reactivos (y presión/volumen en gases):**
-   - Al aumentar $[A]$, hay más moléculas por unidad de volumen $\implies$ aumenta la frecuencia de choques $\implies$ aumenta el número de choques eficaces por segundo $\implies$ aumenta $v$ (si $\alpha > 0$). **$k$ NO cambia.**
-   - *En gases a $T$ constante:* disminuir $V$ aumenta la presión parcial y las concentraciones ($[A] = n_A/V$), por lo que aumenta $v$. Añadir un gas inerte a $V$ constante **no cambia** las concentraciones ni $v$.
-4. **Temperatura (Ecuación de Arrhenius y Maxwell-Boltzmann):**
+1. **Naturaleza de los reactivos:** Se refiere al tipo y fortaleza de los enlaces que deben romperse y reorganizarse, lo que fija la $E_a$ intrínseca de la reacción. Las reacciones iónicas en disolución acuosa ($\text{Ag}^+ + \text{Cl}^- \to \text{AgCl}$, neutralizaciones) son casi instantáneas ($E_a \approx 0$); las que rompen enlaces covalentes fuertes ($\text{H}_2 + \text{O}_2$, $\text{N}_2$) tienen $E_a$ alta y son lentas a $T$ ambiente; igualmente, $\text{Na}$ reacciona violentamente con agua mientras $\text{Fe}$ se oxida muy despacio.
+2. **Estado de agregación y superficie de contacto (grado de división):** Las reacciones en fase gaseosa o disolución son más rápidas que con sólidos compactos por la movilidad de partículas. En sistemas heterogéneos, pulverizar un sólido aumenta la superficie expuesta $\implies$ aumenta la frecuencia de choques en la interfase $\implies$ aumenta $v$ (sin cambiar $k$).
+3. **Concentración de los reactivos:** Al aumentar $[A]$, hay más moléculas por unidad de volumen $\implies$ mayor frecuencia de choques eficaces $\implies$ aumenta $v$ (si $\alpha > 0$). **$k$ NO cambia.**
+4. **Presión (en sistemas gaseosos a $T$ constante):** Aumentar $P$ reduciendo el volumen $V$ comprime el gas y eleva la concentración molar ($[A] = n_A/V = P_A/(RT)$), aumentando los choques por segundo y $v$ (sin cambiar $k$). Añadir un gas inerte a $V$ constante **no cambia** las concentraciones ni $v$.
+5. **Temperatura (Ecuación de Arrhenius y Maxwell-Boltzmann):**
    - **¿Por qué un pequeño aumento de $T$ dispara tanto la velocidad?** (No basta decir *"las moléculas se mueven más rápido"*): Al aumentar $T$, la curva de distribución de energías cinéticas de **Maxwell-Boltzmann** se ensancha y se desplaza hacia energías mayores, haciendo que **aumente exponencialmente la fracción de moléculas con energía igual o superior a $E_a$**, lo que multiplica drásticamente los choques eficaces.
    - **Ecuación de Arrhenius:**
      $$k = A \cdot e^{-\frac{E_a}{R\cdot T}}$$
@@ -259,7 +284,8 @@ En cuestiones teóricas de PAU Madrid, el alumno debe justificar **cada factor**
   $$\frac{E_a}{R\,T_1} = \frac{64\,406}{8{,}314 \times 300} = 25{,}822 \implies A = k_1\,e^{25{,}822} = 1{,}5\times 10^{-4} \cdot (1{,}639 \times 10^{11}) \approx 2{,}46 \times 10^7\text{ s}^{-1}$$
   *(Observa que $A$ tiene exactamente las mismas unidades que $k$: $\text{s}^{-1}$).*
 
-5. **Catalizadores (y su relación con el Equilibrio Químico):**
+6. **Catalizadores (y su relación con el Equilibrio Químico):**
+   *(Nota: algunos temarios añaden un 7.º factor, **Luz / Radiación**, para reacciones fotoquímicas como $\text{H}_2 + \text{Cl}_2$ bajo luz UV, donde los fotones inician radicales sin subir la temperatura).*
    - Un **catalizador** es una sustancia que aumenta la velocidad de reacción (**catalizador positivo**; si la disminuye se llama **inhibidor**) al proporcionar un **mecanismo alternativo de reacción con menor energía de activación ($E_a' < E_a$)**, recuperándose químicamente inalterado al final del proceso.
    - **Tipos:**
      - *Catálisis homogénea:* catalizador y reactivos en la misma fase (ej. $\text{I}^-(ac)$ con $\text{H}_2\text{O}_2(ac)$).
@@ -271,7 +297,7 @@ En cuestiones teóricas de PAU Madrid, el alumno debe justificar **cada factor**
 
 ---
 
-## 5. Mecanismos de Reacción (Nivel 2.º Bachillerato / CEU)
+## 6. Mecanismos de Reacción (Nivel 2.º Bachillerato / CEU)
 
 Una reacción global ajustada rara vez ocurre en un único choque. Normalmente transcurre mediante una secuencia de **etapas elementales** llamada **mecanismo de reacción**:
 
@@ -306,7 +332,7 @@ $$v = k_2\,K_c\,[\text{NO}]^2\,[\text{Br}_2] = k_{\text{obs}}\,[\text{NO}]^2\,[\
 
 ---
 
-## 6. Ampliación de Colegio Exigente (CEU): Leyes Integradas y Vida Media ($t_{1/2}$) SIN Integrales
+## 7. Ampliación de Colegio Exigente (CEU): Leyes Integradas y Vida Media ($t_{1/2}$) SIN Integrales
 
 > **Nota para el profesor:** En la PAU de Madrid no suelen exigirse cálculos con ecuaciones integradas, pero algunos profesores de centros privados como **CEU** las incluyen en exámenes de evaluación. **Cómo explicarlas sin integrar:** se presentan como *fórmulas algebraicas cerradas* asociadas a una *recta experimental* y a un *periodo de semirreacción ($t_{1/2}$)* deducido por simple sustitución de $[A] = [A]_0 / 2$.
 
@@ -334,9 +360,9 @@ $$\ln\left(\frac{[A]_0/2}{[A]_0}\right) = -k\,t_{1/2} \implies \ln\left(\frac{1}
 
 ---
 
-## 7. Los 10 Errores Mortales en PAU Madrid y Cuestiones Modelo
+## 8. Los 10 Errores Mortales en PAU Madrid y Cuestiones Modelo
 
-### 7.1. Checklist de errores frecuentes que debes corregir en clase
+### 8.1. Checklist de errores frecuentes que debes corregir en clase
 
 1. Igualar los órdenes parciales a los coeficientes estequiométricos sin saber si la reacción es elemental.
 2. Olvidar dividir por el coeficiente estequiométrico al pasar de velocidad de una especie a velocidad global de la reacción (o poner negativa la velocidad de desaparición).
@@ -349,7 +375,7 @@ $$\ln\left(\frac{[A]_0/2}{[A]_0}\right) = -k\,t_{1/2} \implies \ln\left(\frac{1}
 9. Incluir productos o intermedios de reacción en la ley de velocidad.
 10. Confundir la constante cinética ($k$, minúscula) con la constante de equilibrio ($K_c$, mayúscula).
 
-### 7.2. Ocho cuestiones teórico-prácticas tipo PAU Madrid (con respuesta modelo)
+### 8.2. Ocho cuestiones teórico-prácticas tipo PAU Madrid (con respuesta modelo)
 
 1. **«En una reacción $A + 2B \rightarrow C$, el orden total es siempre 3.»**
    *Falso.* Los órdenes parciales se determinan experimentalmente y solo coinciden con los coeficientes estequiométricos si se trata de una reacción elemental (en una única etapa).
@@ -370,12 +396,13 @@ $$\ln\left(\frac{[A]_0/2}{[A]_0}\right) = -k\,t_{1/2} \implies \ln\left(\frac{1}
 
 ---
 
-## 8. Guion Sugerido para una Clase de 90 Minutos
+## 9. Guion Sugerido para una Clase de 90 Minutos
 
 | Tramo | Tiempo | Objetivo didáctico | Ejercicios / Actividades |
 | :--- | :---: | :--- | :--- |
+| **0. Apertura e introducción** | 5 min | Definir Cinética Química, contraste Termodinámica vs. Cinética ($2\,\text{H}_2+\text{O}_2$), ejemplos cotidianos y mapa del tema. | Diálogo inicial + tabla comparativa. |
 | **1. Velocidad y estequiometría** | 15 min | Distinguir $v_{\text{reacción}}$ de $v_{\text{especie}}$, unidades y paso moles $\to$ molaridad. | Ejemplo 1 (tablero) + lectura de gráfica $[R](t)$. |
 | **2. Ley de velocidad y tablas** | 25 min | Plantear $v = k[A]^\alpha[B]^\beta$, hallar órdenes sin integrales, deducir unidades de $k$ y cambios de volumen. | Ejemplos 2 y 3 (hacer que el alumno resuelva el segundo solo). |
-| **3. Colisiones, perfiles y catálisis** | 20 min | Dibujar perfiles exo/endo, relación $\Delta H = E_{a,\text{dir}} - E_{a,\text{inv}}$, efecto del catalizador sobre $E_a$ y no sobre $K_c$. | Ejemplo 4 + 4 cuestiones V/F rápidas orales. |
+| **3. Colisiones, perfiles y catálisis** | 15 min | Dibujar perfiles exo/endo, relación $\Delta H = E_{a,\text{dir}} - E_{a,\text{inv}}$, efecto del catalizador sobre $E_a$ y no sobre $K_c$. | Ejemplo 4 + 4 cuestiones V/F rápidas orales. |
 | **4. Arrhenius y temperatura** | 15 min | Maxwell-Boltzmann cualitativo, cadena lógica de Arrhenius y paso obligado a $\text{K}$ y $\text{J}\cdot\text{mol}^{-1}$. | Ejemplo 5 (cálculo de $E_a$ con calculadora). |
 | **5. Mecanismos (+ ampliación CEU)** | 15 min | Etapa lenta, intermedio vs. catalizador; solo si lo da en clase, tabla cerrada de orden 0/1/2 y $t_{1/2}$. | Ejemplo 6 (y Ejemplo 7 si lo ve en su colegio). |

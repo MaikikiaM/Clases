@@ -4,7 +4,7 @@
 \usepackage[spanish,es-nodecimaldot,es-noquoting]{babel}
 \usepackage{lmodern}
 \usepackage{amsmath,amssymb,amsfonts,mathtools}
-\usepackage[a4paper, top=1.55cm, bottom=1.65cm, left=1.55cm, right=1.55cm, headheight=14pt]{geometry}
+\usepackage[a4paper, top=1.35cm, bottom=1.45cm, left=1.45cm, right=1.45cm, headheight=14pt]{geometry}
 \usepackage{array,tabularx,booktabs,multicol,multirow}
 \usepackage[table]{xcolor}
 \usepackage[most]{tcolorbox}
@@ -152,6 +152,35 @@ Leyes integradas (orden 0, 1, 2) y $t_{1/2}$ & No prioritario & Posible ampliaci
   \item \textbf{Si piensas:} \emph{«Aplicamos estado estacionario al intermedio...»} $\longrightarrow$ \textbf{Di en clase:} \emph{«Manda la etapa más lenta. Si el intermedio sale en la etapa lenta y viene de un equilibrio rápido previo (solo ampliación CEU), se despeja algebraicamente con $K_c$.»}
 \end{itemize}
 \end{trucobox}
+
+% ==============================================================================
+\section{Introducción de Apertura: ¿Qué es la Cinética Química?}
+% ==============================================================================
+
+\begin{formulabox}{Guion de apertura de clase (los primeros 5 minutos)}
+\small
+\emph{«Hasta ahora, con la Termoquímica sabías si una reacción \textbf{puede} ocurrir ($\Delta G < 0$) y con el Equilibrio sabrás \textbf{hasta dónde} llega ($K_c$). Pero ninguna de las dos te dice \textbf{cuánto tarda}. La \textbf{Cinética Química} estudia la \textbf{velocidad} de las reacciones químicas, los \textbf{factores} que la modifican y el \textbf{mecanismo} (la secuencia de etapas) por el que los reactivos se transforman en productos.»}
+\end{formulabox}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.22}
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{3.6cm} X X@{}}
+\toprule
+\textbf{Comparativa} & \textbf{Termodinámica ($\Delta H, \Delta S, \Delta G$)} & \textbf{Cinética Química ($v, k, E_a$)} \\
+\midrule
+Pregunta que responde & ¿Es espontánea / viable la reacción? & ¿Con qué rapidez ocurre y por qué camino? \\
+De qué depende & Solo de estados inicial y final (función de estado). & Del camino/mecanismo (barrera $E_a$, $T$, choques, catalizador). \\
+Ejemplo estrella ($25\,^\circ\text{C}$) & $2\,\mathrm{H_2(g)} + \mathrm{O_2(g)} \to 2\,\mathrm{H_2O(l)}$: $\Delta G^\circ < 0$, $\Delta H^\circ \approx -571{,}6\text{ kJ}$ (\textbf{muy espontánea}). & Sin chispa ni catalizador tarda \textbf{miles de millones de años} (\textbf{bloqueada} por una $E_a$ muy alta). \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\textbf{Ejemplos cotidianos y objetivos del tema:}\nopagebreak
+\begin{itemize}
+  \item \textbf{Contrastes reales:} precipitaciones o neutralizaciones (instantáneas) frente a oxidación del hierro, putrefacción o diamante $\to$ grafito (espontáneas pero lentísimas). En la vida diaria frenamos reacciones en la nevera ($T\downarrow \Rightarrow v\downarrow$), las aceleramos con la olla a presión ($T\uparrow \Rightarrow v\uparrow$) o usamos catalizadores (tubo de escape, enzimas digestivas).
+  \item \textbf{4 metas de la clase:} (1) medir $v$ con estequiometría; (2) deducir órdenes y $k$ desde tablas sin integrales; (3) justificar factores, $E_a$, Arrhenius y catalizadores; (4) identificar etapa lenta, intermedios y (si aplica en el CEU) fórmulas cerradas de $t_{1/2}$.
+\end{itemize}
 
 % ==============================================================================
 \section{Concepto de Velocidad de Reacción, Estequiometría y Gráficas}
@@ -415,11 +444,12 @@ Una reacción reversible tiene $\Delta H = -45\text{ kJ}\cdot\text{mol}^{-1}$ y 
 % ==============================================================================
 \section{Factores que Modifican la Velocidad y Ecuación de Arrhenius}
 % ==============================================================================
-
+\emph{Nota: según el libro de texto se enumeran 5 o 6 factores (separando Presión en gases de Concentración, o añadiendo Luz/Radiación en reacciones fotoquímicas como $\mathrm{H_2}+\mathrm{Cl_2}$).}
 \begin{enumerate}
-  \item \textbf{Naturaleza de los reactivos:} enlaces fuertes que romper $\Rightarrow E_a$ alta $\Rightarrow$ reacción lenta; reacciones iónicas en disolución acuosa $\Rightarrow E_a$ muy baja $\Rightarrow$ casi instantáneas.
-  \item \textbf{Superficie de contacto (estado de agregación):} en sistemas heterogéneos, pulverizar un sólido aumenta la superficie expuesta $\Rightarrow$ más choques por segundo $\Rightarrow$ mayor $v$ (sin cambiar $k$).
-  \item \textbf{Concentración (y $P/V$ en gases):} al aumentar $[A]$, hay más moléculas por unidad de volumen $\Rightarrow$ mayor frecuencia de choques eficaces $\Rightarrow$ aumenta $v$ (si $\alpha > 0$), pero \textbf{$k$ NO cambia}. En gases a $T$ constante, reducir $V$ aumenta $[A] = n/V$ y sube $v$; añadir un gas inerte a $V$ constante no modifica $[A]$ ni $v$.
+  \item \textbf{Naturaleza de los reactivos:} tipo y fortaleza de los enlaces que deben romperse y reorganizarse (fija la $E_a$ intrínseca). Reacciones iónicas en disolución acuosa ($\mathrm{Ag^+}+\mathrm{Cl^-}$) $\Rightarrow E_a \approx 0$ $\Rightarrow$ instantáneas; enlaces covalentes fuertes ($\mathrm{H_2}+\mathrm{O_2}$, $\mathrm{N_2}$) $\Rightarrow E_a$ alta $\Rightarrow$ lentas; reactividad propia ($\mathrm{Na}$ vs. $\mathrm{Fe}$ con $\mathrm{H_2O}$).
+  \item \textbf{Estado físico y superficie de contacto:} gases y disoluciones chocan con más movilidad que sólidos. En sistemas heterogéneos, pulverizar un sólido aumenta la superficie expuesta $\Rightarrow$ más choques por segundo $\Rightarrow$ mayor $v$ (sin cambiar $k$).
+  \item \textbf{Concentración de los reactivos:} al aumentar $[A]$, hay más moléculas por unidad de volumen $\Rightarrow$ mayor frecuencia de choques eficaces $\Rightarrow$ aumenta $v$ (si $\alpha > 0$), pero \textbf{$k$ NO cambia}.
+  \item \textbf{Presión (en gases a $T$ constante):} comprimir (reducir $V$) eleva $[A] = n/V = P/(RT)$ y sube $v$ (sin cambiar $k$); añadir un gas inerte a $V$ constante no altera $[A]$ ni $v$.
   \item \textbf{Temperatura (Maxwell-Boltzmann y Ecuación de Arrhenius):}
 \end{enumerate}
 
@@ -490,7 +520,7 @@ E_a = \frac{3{,}6889 \times 8{,}314}{4{,}7619\times 10^{-4}} \approx 64\,406\tex
 Factor preexponencial: $A = k_1\,e^{E_a/(RT_1)} = 1{,}5\times 10^{-4}\cdot e^{64406/(8{,}314\cdot 300)} \approx \mathbf{2{,}46\times 10^{7}\text{ s}^{-1}}$.
 \end{ejemplobox}
 
-\begin{trampabox}{Catalizadores vs. Equilibrio Químico (Pregunta fija en PAU Madrid)}
+\begin{trampabox}{6.\textsuperscript{o} Factor: Catalizadores vs. Equilibrio Químico (Pregunta fija en PAU Madrid)}
 \small
 Un \textbf{catalizador positivo} acelera la reacción proporcionando un \textbf{mecanismo alternativo con menor $E_a$} y se recupera químicamente inalterado (catálisis homogénea, heterogénea o enzimática; un \textbf{inhibidor} la frena).
 \begin{itemize}
@@ -620,9 +650,10 @@ Para $2\,\mathrm{N_2O_5(g)} \rightarrow 4\,\mathrm{NO_2(g)} + \mathrm{O_2(g)}$ (
 \toprule
 \textbf{Bloque} & \textbf{Tiempo} & \textbf{Objetivo clave} & \textbf{Práctica recomendada} \\
 \midrule
+0. Apertura e introducción & 5 min & Definir Cinética, Termodinámica vs. Cinética ($2\,\mathrm{H_2}+\mathrm{O_2}$) y metas. & Diálogo inicial + tabla comparativa. \\
 1. Velocidad y estequiometría & 15 min & Distinguir $v_{\text{reacción}}$ de $v_{\text{especie}}$ y pasar moles a molaridad. & Ejemplo 1 + lectura de gráfica $[R](t)$. \\
 2. Ley de velocidad y tablas & 25 min & Tablas por cocientes (sin integrales), unidades de $k$ y cambios de $V$. & Ejemplo 2 (guiado) + Ejemplo 3 (solo). \\
-3. Perfiles y catalizadores & 20 min & Diagramas exo/endo, $\Delta H = E_{a,\text{dir}} - E_{a,\text{inv}}$ y $k$ vs. $K_c$. & Ejemplo 4 + 4 preguntas V/F orales. \\
+3. Perfiles y catalizadores & 15 min & Diagramas exo/endo, $\Delta H = E_{a,\text{dir}} - E_{a,\text{inv}}$ y $k$ vs. $K_c$. & Ejemplo 4 + 4 preguntas V/F orales. \\
 4. Arrhenius y temperatura & 15 min & Maxwell-Boltzmann, cadena lógica y paso obligado a $\text{K}$ y $\text{J/mol}$. & Ejemplo 5 con calculadora. \\
 5. Mecanismos (+ CEU) & 15 min & Etapa lenta, intermedio vs. catalizador; $t_{1/2}$ solo si lo da en clase. & Ejemplo 6 (y Ejemplo 7 si aplica). \\
 \bottomrule
