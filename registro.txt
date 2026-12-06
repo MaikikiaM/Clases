@@ -1714,3 +1714,9 @@ SESIÓN: 05/12/2026 - Batería de 50 ejercicios de Cinética Química (formato c
 - Verificación técnica:
   * Validación matemática en Python de todos los casos numéricos (`verify_all()` + comprobación de ausencia de llaves sin interpolar) y revisión visual mediante `pdftoppm` de páginas de enunciados (`stu-1..6.png`) y soluciones (`sol-01..13.png`).
 ================================================================================
+
+NOTA (06/12/2026 - 10:50):
+- Prompts literales del usuario:
+  * [06/12/2026 10:50]: "y los ejercicios abarcan todo ejercicio posible de cinetica entonves?"
+- Respuesta: Confirmación honesta de que los 50 ejercicios cubren prácticamente el 100 % de los casos exigibles en 2.º Bachillerato (PAU Madrid LOMLOE y ampliación CEU sin integrales), enumerando además 4 variantes raras/rebuscadas de examen por si las quiere tener en el radar (tablas de velocidades iniciales con presiones parciales en atm, tablas donde la columna sea $v_{\text{des}}(A)$ en lugar de $v$ global, tabla $[A](t)$ para comprobar orden 1 verificando $t_{1/2}$ constante, y equilibrio previo de disociación $X_2 \rightleftharpoons 2X$ que genera orden $1/2$).
+================================================================================
