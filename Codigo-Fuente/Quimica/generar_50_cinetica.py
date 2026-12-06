@@ -205,7 +205,7 @@ exercises = [
         <b>Correcta:</b> v = &minus;&frac12; (&Delta;[N<sub>2</sub>O<sub>5</sub>]/&Delta;t) = +0,010 mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup>."""
     },
     {
-        "prompt": f"""Para la descomposición A &rarr; 2 B se mide [A] en función del tiempo:{table_html(["t (s)", "0", "20", "40", "60"], ["[A] (mol&middot;L<sup>&minus;1</sup>)", "1,00", "0,60", "0,36", "0,22"])}
+        "prompt": f"""Para la descomposición A &rarr; 2 B se mide [A] en función del tiempo:{table_html(["t (s)", "0", "20", "40", "60"], [["[A] (mol&middot;L<sup>&minus;1</sup>)", "1,00", "0,60", "0,36", "0,22"]])}
         a) Calcule la velocidad media de reacción en el intervalo [0, 20] s y en el intervalo [40, 60] s.<br>
         b) Calcule la velocidad media de formación de B en los primeros 40 s.""",
         "solution": f"""a) En [0, 20] s: v&#772; = &minus;{frac("0,60 &minus; 1,00","20 &minus; 0")} = <b>0,020 mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>. En [40, 60] s: v&#772; = &minus;{frac("0,22 &minus; 0,36","60 &minus; 40")} = <b>7,0 &middot; 10<sup>&minus;3</sup> mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b> (disminuye al bajar [A]).<br>
@@ -226,20 +226,7 @@ exercises = [
         "solution": f"""a) &Delta;n(Br<sub>2</sub>) = 0,30 &minus; 0,50 = &minus;0,20 mol &rArr; &Delta;[Br<sub>2</sub>] = {frac("&minus;0,20","4,0")} = &minus;0,050 M. Luego v&#772; = &minus;{frac("&minus;0,050","25")} = <b>2,0 &middot; 10<sup>&minus;3</sup> mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>.<br>
         b) Por estequiometría (2 NO : 1 Br<sub>2</sub>), se consumen 0,40 mol de NO &rArr; quedan 0,80 &minus; 0,40 = 0,40 mol &rArr; [NO] = {frac("0,40","4,0")} = <b>0,10 M</b>."""
     },
-    {
-        "prompt": """Escriba la relación entre las velocidades de desaparición de reactivos y aparición de productos para las reacciones:<br>
-        a) 2 H<sub>2</sub>S(g) + 3 O<sub>2</sub>(g) &rarr; 2 SO<sub>2</sub>(g) + 2 H<sub>2</sub>O(g)<br>
-        b) Fe<sub>2</sub>O<sub>3</sub>(s) + 3 CO(g) &rarr; 2 Fe(s) + 3 CO<sub>2</sub>(g) <i>(expresando solo las especies en fase gas)</i>.""",
-        "solution": f"""a) v = &minus;{frac("1","2")}{frac("&Delta;[H<sub>2</sub>S]","&Delta;t")} = &minus;{frac("1","3")}{frac("&Delta;[O<sub>2</sub>]","&Delta;t")} = +{frac("1","2")}{frac("&Delta;[SO<sub>2</sub>]","&Delta;t")} = +{frac("1","2")}{frac("&Delta;[H<sub>2</sub>O]","&Delta;t")}.<br>
-        b) v = &minus;{frac("1","3")}{frac("&Delta;[CO]","&Delta;t")} = +{frac("1","3")}{frac("&Delta;[CO<sub>2</sub>]","&Delta;t")}."""
-    },
-    {
-        "prompt": """Explique la diferencia entre velocidad media y velocidad instantánea de una reacción química. ¿Por qué en los estudios experimentales suele medirse la velocidad inicial (en t &approx; 0)?""",
-        "solution": """La <b>velocidad media</b> mide la variación de concentración dividida por un intervalo finito &Delta;t = t<sub>2</sub> &minus; t<sub>1</sub> (pendiente de la secante). La <b>velocidad instantánea</b> es el valor en un instante concreto t (pendiente de la tangente cuando &Delta;t &rarr; 0).<br>
-        Se mide en <b>t &approx; 0</b> porque en ese momento conocemos con exactitud las concentraciones iniciales introducidas antes de que se consuman."""
-    },
-
-    # --- BLOQUE 2: ECUACIÓN DE VELOCIDAD, ÓRDENES, UNIDADES DE k, TABLAS, V/P (22) ---
+    # --- BLOQUE 2: ECUACIÓN DE VELOCIDAD, ÓRDENES, UNIDADES DE k, TABLAS, V/P (18) ---
     {
         "prompt": f"""Para la reacción 2 NO(g) + O<sub>2</sub>(g) &rarr; 2 NO<sub>2</sub>(g) a 25 &deg;C, se obtienen los datos:{table_html(["Exp.", "[NO]<sub>0</sub> (M)", "[O<sub>2</sub>]<sub>0</sub> (M)", "v<sub>0</sub> (mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup>)"], [["1","0,010","0,010","7,0 &middot; 10<sup>&minus;5</sup>"],["2","0,020","0,010","2,8 &middot; 10<sup>&minus;4</sup>"],["3","0,010","0,030","2,1 &middot; 10<sup>&minus;4</sup>"]])}
         a) Determine los órdenes parciales, el orden total y la ley de velocidad.<br>
@@ -312,13 +299,6 @@ exercises = [
         Ley: <b>v = k[B]<sup>2</sup></b> (A no interviene); &nbsp; k = {frac("0,060","0,20<sup>2</sup>")} = <b>1,5 L&middot;mol<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>."""
     },
     {
-        "prompt": """La reacción 2 A(g) + B(g) &rarr; 2 C(g) tiene por ley experimental v = k[A][B] con k = 0,40 L&middot;mol<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup>. Cuando [A] = 0,20 M y [B] = 0,30 M, calcule:<br>
-        a) La velocidad de la reacción.<br>
-        b) La velocidad de desaparición de A y la de formación de C en ese instante.""",
-        "solution": """a) v = 0,40 &middot; 0,20 &middot; 0,30 = <b>0,024 mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>.<br>
-        b) v<sub>des</sub>(A) = 2 &middot; v = <b>0,048 mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>; &nbsp; v<sub>form</sub>(C) = 2 &middot; v = <b>0,048 mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>."""
-    },
-    {
         "prompt": """Indique el orden total de cada reacción a partir únicamente de las unidades de k:<br>
         a) k<sub>1</sub> = 3,4 &middot; 10<sup>&minus;2</sup> L&middot;mol<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup> &nbsp;&nbsp;
         b) k<sub>2</sub> = 1,8 &middot; 10<sup>&minus;4</sup> s<sup>&minus;1</sup> &nbsp;&nbsp;
@@ -364,13 +344,6 @@ exercises = [
         b) v = 0,050 &middot; 0,40 &middot; 0,05 = <b>1,0 &middot; 10<sup>&minus;3</sup> mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>."""
     },
     {
-        "prompt": """Para la reacción 2 A + B &rarr; C, la ley de velocidad es v = k[A]<sup>2</sup>[B] con k = 3,0 L<sup>2</sup>&middot;mol<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup>.<br>
-        a) Calcule v cuando [A] = 0,10 M y [B] = 0,20 M.<br>
-        b) Calcule la nueva velocidad si se duplica [A] y se reduce a la mitad [B].""",
-        "solution": """a) v = 3,0 &middot; (0,10)<sup>2</sup> &middot; 0,20 = <b>6,0 &middot; 10<sup>&minus;3</sup> mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>.<br>
-        b) v' = k(2[A])<sup>2</sup>([B]/2) = 4 &middot; &frac12; &middot; v = 2v = <b>0,012 mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>."""
-    },
-    {
         "prompt": """En la reacción 2 NO(g) + 2 H<sub>2</sub>(g) &rarr; N<sub>2</sub>(g) + 2 H<sub>2</sub>O(g), la ecuación de velocidad experimental es v = k[NO]<sup>2</sup>[H<sub>2</sub>].<br>
         a) ¿Por qué el orden respecto al H<sub>2</sub> es 1 y no 2 como indica la ecuación ajustada?<br>
         b) Indique el orden parcial respecto a cada reactivo, el orden total y las unidades de k.""",
@@ -381,20 +354,8 @@ exercises = [
         "prompt": """Una reacción gaseosa A(g) &rarr; B(g) + C(g) sigue la ley v = k[A]<sup>2</sup> a T constante. Si en un reactor de pistón móvil se triplica la presión comprimiendo el gas a T constante, ¿en qué factor cambia la velocidad? ¿Cambia la constante k?""",
         "solution": """Al triplicar P comprimiendo el gas a T constante (V' = V/3), la concentración se triplica ([A]' = 3[A]). Como <b>k no cambia</b> (solo depende de T y catalizador), v' = k(3[A])<sup>2</sup> = <b>9v</b> (la velocidad aumenta 9 veces)."""
     },
-    {
-        "prompt": """Se tienen dos reacciones: R1 (v = k<sub>1</sub>[A]) y R2 (v = k<sub>2</sub>[A]<sup>0</sup>). Explique qué ocurre con la velocidad de cada una al:<br>
-        a) Duplicar la concentración de A.<br>
-        b) Reducir la concentración de A prácticamente hasta agotarla.""",
-        "solution": """a) En R1 (orden 1), al duplicar [A] la velocidad se <b>duplica</b>. En R2 (orden 0), v = k<sub>2</sub> es constante, luego <b>no cambia</b> al duplicar [A].<br>
-        b) En R1 va disminuyendo de forma continua hasta hacerse 0; en R2 mantiene velocidad constante mientras quede A y cae bruscamente a 0 cuando A se agota por completo."""
-    },
-    {
-        "prompt": """Para una reacción 2 A(g) + B(g) &rarr; D(g) con v = k[A][B]<sup>2</sup>, indique qué le ocurre a la velocidad si el volumen del recipiente se reduce a la tercera parte a temperatura constante.""",
-        "solution": """Al reducirse V a V/3 con los mismos moles y T constante, todas las concentraciones se triplican ([A]' = 3[A], [B]' = 3[B]) y k permanece constante:<br>
-        v' = k(3[A])(3[B])<sup>2</sup> = 3 &middot; 9 &middot; k[A][B]<sup>2</sup> = <b>27v</b> (aumenta 27 veces)."""
-    },
 
-    # --- BLOQUE 3: FACTORES DE VELOCIDAD, COLISIONES (SIN PERFILES) Y CATALIZADORES (8) ---
+    # --- BLOQUE 3: FACTORES DE VELOCIDAD, COLISIONES (SIN PERFILES) Y CATALIZADORES (6) ---
     {
         "prompt": """Enumere los 6 factores que modifican la velocidad de una reacción química y explique brevemente el efecto de cada uno sobre la velocidad y sobre la constante cinética k.""",
         "solution": """1) <b>Naturaleza de los reactivos:</b> enlaces más débiles/iónicos &rArr; mayor k y mayor v.<br>
@@ -428,10 +389,6 @@ exercises = [
         &bull; <b>Enzimática:</b> biocatalizadores proteicos muy específicos (ej. catalasa en sangre sobre H<sub>2</sub>O<sub>2</sub>)."""
     },
     {
-        "prompt": """¿Por qué una mezcla de H<sub>2</sub>(g) y Cl<sub>2</sub>(g) permanece inalterada en la oscuridad, pero reacciona violentamente al iluminarla con luz ultravioleta? ¿Qué factor cinético interviene?""",
-        "solution": """Interviene la <b>radiación electromagnética / luz</b> (reacción fotoquímica). Los fotones UV aportan energía para romper el enlace Cl&minus;Cl formando átomos/radicales muy reactivos que desencadenan la reacción a gran velocidad sin necesidad de calentar el recipiente."""
-    },
-    {
         "prompt": """Indique qué le ocurre a la velocidad de la reacción CaCO<sub>3</sub>(s) + 2 HCl(ac) &rarr; CaCl<sub>2</sub>(ac) + CO<sub>2</sub>(g) + H<sub>2</sub>O(l) si:<br>
         a) Se sustituyen los trozos de mármol por mármol pulverizado.<br>
         b) Se utiliza HCl 2 M en lugar de HCl 0,5 M.<br>
@@ -439,13 +396,6 @@ exercises = [
         "solution": """a) <b>Aumenta</b> (mayor superficie de contacto del sólido).<br>
         b) <b>Aumenta</b> (mayor concentración de HCl &rArr; más choques por segundo).<br>
         c) <b>Disminuye</b> (al bajar T disminuye k según Arrhenius)."""
-    },
-    {
-        "prompt": """Se introducen reactivos gaseosos en un recipiente rígido de volumen fijo. Razone si aumentará la velocidad de reacción al:<br>
-        a) Introducir más cantidad de uno de los reactivos gaseosos (con orden &gt; 0).<br>
-        b) Introducir nitrógeno gas (inerte en esa reacción) a temperatura constante.""",
-        "solution": """a) <b>Aumenta</b>, porque al añadir moles en el mismo volumen V sube la concentración molar (n/V) de ese reactivo.<br>
-        b) <b>No cambia</b>, porque al añadir un gas inerte a V y T constantes sube la presión total, pero no cambian las concentraciones molares (ni las presiones parciales) de los reactivos."""
     },
 
     # --- BLOQUE 4: ECUACIÓN DE ARRHENIUS Y TEMPERATURA (10) ---
@@ -473,7 +423,7 @@ exercises = [
     },
     {
         "prompt": """Una reacción de primer orden tiene k = 2,5 &middot; 10<sup>&minus;3</sup> s<sup>&minus;1</sup> a 310 K y E<sub>a</sub> = 52,0 kJ&middot;mol<sup>&minus;1</sup>. Calcule el factor preexponencial A de la ecuación de Arrhenius con sus unidades. <i>(R = 8,314 J&middot;mol<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup>).</i>""",
-        "solution": """De k = A &middot; e<sup>&minus;E<sub>a</sub>/(RT)</sup> despejamos A = k &middot; e<sup>+E<sub>a</sub>/(RT)</sup> con E<sub>a</sub> = 52 000 J/mol:<br>
+        "solution": f"""De k = A &middot; e<sup>&minus;E<sub>a</sub>/(RT)</sup> despejamos A = k &middot; e<sup>+E<sub>a</sub>/(RT)</sup> con E<sub>a</sub> = 52 000 J/mol:<br>
         {frac("E<sub>a</sub>","RT")} = {frac("52 000","8,314 &middot; 310")} = 20,176 &rArr; A = 2,5 &middot; 10<sup>&minus;3</sup> &middot; e<sup>20,176</sup> = <b>1,45 &middot; 10<sup>6</sup> s<sup>&minus;1</sup></b>."""
     },
     {
@@ -608,7 +558,7 @@ def build_html(is_solved=False):
     background: #ffffff;
   }}
   .exercise {{
-    margin-bottom: {"11pt" if not is_solved else "12.5pt"};
+    margin-bottom: {"9.5pt" if not is_solved else "12.5pt"};
     page-break-inside: avoid;
     break-inside: avoid;
     text-align: justify;
