@@ -1732,3 +1732,9 @@ NOTA (06/12/2026 - 10:59):
   * [06/12/2026 10:59]: "donde estan los 4 ejercicios raros que me has dicho? Quiero ver qué quieres decir"
 - Respuesta: Localización exacta en la numeración actual de los PDFs (y explicación de por qué dos se incluyeron tal cual y los otros dos se adaptaron al haber excluido leyes integradas/vida media y mecanismos/equilibrio): #6 (presiones parciales en atm), #42 (tabla con $v_{\text{des},0}(A)$ en lugar de $v$ global), #27 (tabla $[A](t)$ adaptada a velocidades medias por tramos, sin $t_{1/2}$ ni leyes integradas) y #31 / #19 (orden fraccionario $1/2$ y saltos no enteros por logaritmos, sin usar mecanismos de disociación en equilibrio).
 ================================================================================
+
+NOTA (06/12/2026 - 11:33):
+- Prompts literales del usuario:
+  * [06/12/2026 11:32]: "esta perfecto todo menos lo de las presiones parciales"
+- Acciones y respuesta: Sustituido el ejercicio #6 (presiones parciales en atm) por un ejercicio clásico PAU Madrid en disolución acuosa con molaridades ($\mathrm{S_2O_8^{2-}} + 3\,\mathrm{I^-} \to 2\,\mathrm{SO_4^{2-}} + \mathrm{I_3^-}$, órdenes $1$ y $1$, $k = 8{,}75\cdot 10^{-3}\text{ L}\cdot\text{mol}^{-1}\cdot\text{s}^{-1}$ y velocidad de formación de $\mathrm{SO_4^{2-}}$). Verificado en Python (`verify_all()`), recompilados `ejercicios_50_cinetica_quimica.pdf` (6 págs., 283.469 bytes) y `ejercicios_50_cinetica_quimica_resueltos.pdf` (12 págs., 575.051 bytes) e inspeccionado visualmente (`stu-1.png`, `sol-01.png`).
+================================================================================

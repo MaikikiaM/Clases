@@ -94,10 +94,10 @@ def verify_all():
     assert round(math.log(0.057 / 0.028) / math.log(2)) == 1
     assert round(math.log(0.224 / 0.057) / math.log(2)) == 2
 
-    # E13: partial pressures in atm: 2 NO + Cl2 -> 2 NOCl (2, 1, k=2.5 atm^-2 s^-1)
-    assert abs(2.5e-3 / (0.10**2 * 0.10) - 2.5) < 1e-9
-    assert abs(1.0e-2 / (0.20**2 * 0.10) - 2.5) < 1e-9
-    assert abs(5.0e-3 / (0.10**2 * 0.20) - 2.5) < 1e-9
+    # E13: S2O8^2- + 3 I- -> 2 SO4^2- + I3- (1, 1, k = 8.75e-3 L mol^-1 s^-1)
+    assert abs(1.4e-5 / (0.040 * 0.040) - 8.75e-3) < 1e-12
+    assert abs(2.8e-5 / (0.080 * 0.040) - 8.75e-3) < 1e-12
+    assert abs(1.4e-5 / (0.080 * 0.020) - 8.75e-3) < 1e-12
 
     # E14: table gives v_des(A) for 2A + B -> C: alpha=1, beta=2, k_A = 0.020/(0.1*0.1^2)=20, k_global=10
     assert abs(0.020 / (0.10 * 0.10**2) - 20.0) < 1e-9
@@ -273,10 +273,14 @@ exercises = [
         Ley: <b>v = k[A]<sup>2</sup>[B]</b>. De los tres experimentos: k<sub>1</sub> = 7000, k<sub>2</sub> = 7125, k<sub>3</sub> = 7000 &rArr; k &approx; <b>7,0 &middot; 10<sup>3</sup> L<sup>2</sup>&middot;mol<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup></b>."""
     },
     {
-        "prompt": f"""Para 2 NO(g) + Cl<sub>2</sub>(g) &rarr; 2 NOCl(g) a T constante se miden presiones parciales iniciales:{table_html(["Exp.", "p<sub>0</sub>(NO) (atm)", "p<sub>0</sub>(Cl<sub>2</sub>) (atm)", "v<sub>0</sub> (atm&middot;s<sup>&minus;1</sup>)"], [["1","0,10","0,10","2,5 &middot; 10<sup>&minus;3</sup>"],["2","0,20","0,10","1,0 &middot; 10<sup>&minus;2</sup>"],["3","0,10","0,20","5,0 &middot; 10<sup>&minus;3</sup>"]])}
-        Determine los órdenes parciales, la ley de velocidad en función de las presiones parciales y el valor de k con sus unidades.""",
-        "solution": f"""Exp. 2/1: {frac("1,0&middot;10<sup>&minus;2</sup>","2,5&middot;10<sup>&minus;3</sup>")} = 4 = 2<sup>&alpha;</sup> &rArr; <b>&alpha; = 2</b>. Exp. 3/1: {frac("5,0&middot;10<sup>&minus;3</sup>","2,5&middot;10<sup>&minus;3</sup>")} = 2 = 2<sup>&beta;</sup> &rArr; <b>&beta; = 1</b>.<br>
-        Ley: <b>v = k &middot; p(NO)<sup>2</sup> &middot; p(Cl<sub>2</sub>)</b>. Constante: k = {frac("2,5&middot;10<sup>&minus;3</sup>","(0,10)<sup>2</sup>(0,10)")} = <b>2,5 atm<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup></b>."""
+        "prompt": f"""Para la reacción en disolución acuosa S<sub>2</sub>O<sub>8</sub><sup>2&minus;</sup>(ac) + 3 I<sup>&minus;</sup>(ac) &rarr; 2 SO<sub>4</sub><sup>2&minus;</sup>(ac) + I<sub>3</sub><sup>&minus;</sup>(ac) a 25 &deg;C, se obtienen estos datos:{table_html(["Exp.", "[S<sub>2</sub>O<sub>8</sub><sup>2&minus;</sup>]<sub>0</sub> (M)", "[I<sup>&minus;</sup>]<sub>0</sub> (M)", "v<sub>0</sub> (mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup>)"], [["1","0,040","0,040","1,4 &middot; 10<sup>&minus;5</sup>"],["2","0,080","0,040","2,8 &middot; 10<sup>&minus;5</sup>"],["3","0,080","0,020","1,4 &middot; 10<sup>&minus;5</sup>"]])}
+        a) Determine los órdenes parciales, el orden total y la ecuación de velocidad.<br>
+        b) Calcule k con sus unidades.<br>
+        c) Calcule la velocidad inicial de formación del ion SO<sub>4</sub><sup>2&minus;</sup> en el Experimento 1.""",
+        "solution": f"""a) Exp. 2/1 ([I<sup>&minus;</sup>] cte): {frac("2,8&middot;10<sup>&minus;5</sup>","1,4&middot;10<sup>&minus;5</sup>")} = 2 = 2<sup>&alpha;</sup> &rArr; <b>&alpha; = 1</b>. Exp. 2/3 ([S<sub>2</sub>O<sub>8</sub><sup>2&minus;</sup>] cte): {frac("2,8&middot;10<sup>&minus;5</sup>","1,4&middot;10<sup>&minus;5</sup>")} = 2 = 2<sup>&beta;</sup> &rArr; <b>&beta; = 1</b>.<br>
+        Orden total = <b>2</b>; ley: <b>v = k[S<sub>2</sub>O<sub>8</sub><sup>2&minus;</sup>][I<sup>&minus;</sup>]</b>.<br>
+        b) k = {frac("1,4&middot;10<sup>&minus;5</sup>","0,040 &middot; 0,040")} = <b>8,75 &middot; 10<sup>&minus;3</sup> L&middot;mol<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>.<br>
+        c) v<sub>form,0</sub>(SO<sub>4</sub><sup>2&minus;</sup>) = 2 &middot; v<sub>0</sub> = 2 &middot; 1,4 &middot; 10<sup>&minus;5</sup> = <b>2,8 &middot; 10<sup>&minus;5</sup> mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>."""
     },
     {
         "prompt": f"""Para la reacción 2 A + B &rarr; C, la tabla recoge la <i>velocidad inicial de desaparición de A</i>, v<sub>des,0</sub>(A):{table_html(["Exp.", "[A]<sub>0</sub> (M)", "[B]<sub>0</sub> (M)", "v<sub>des,0</sub>(A) (M&middot;s<sup>&minus;1</sup>)"], [["1","0,10","0,10","0,020"],["2","0,20","0,10","0,040"],["3","0,10","0,20","0,080"]])}
