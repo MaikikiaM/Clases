@@ -1744,3 +1744,9 @@ NOTA (06/12/2026 - 11:36):
   * [06/12/2026 11:35]: "si lo bajamos a 30 ejercicios se ìerde contenido?"
 - Respuesta: Análisis de cobertura: al reducir de 50 a 30 ejercicios no se pierde ningún tipo ni variante conceptual o de cálculo (hay unos ~28-30 casos distintos y los otros ~20 son repetición con distintos números para coger soltura en tablas y Arrhenius). Propuesta de reparto exacto en 30 ejercicios (5 de velocidad media/estequiometría/gráfica, 11 de ley de velocidad/tablas/unidades/V-P, 4 de 6 factores/colisiones/catalizadores, 6 de Arrhenius y 4 de justificaciones/V-F) manteniendo todas las variantes únicas y dejando la decisión al usuario.
 ================================================================================
+
+NOTA (06/12/2026 - 11:40):
+- Prompts literales del usuario:
+  * [06/12/2026 11:37]: "Pues si, bajemoslo a 30"
+- Acciones y respuesta: Compactada la batería manteniendo el 100 % de los casos y variantes únicas (sin repeticiones mecánicas ni temas excluidos) en `Codigo-Fuente/Quimica/generar_30_cinetica.py`, generando `ejercicios_30_cinetica_quimica.pdf` (5 págs. A4, 217.932 bytes) y `ejercicios_30_cinetica_quimica_resueltos.pdf` (8 págs. A4, 424.312 bytes), y retirados los archivos previos de 50 ejercicios (`generar_50_cinetica.py` y `ejercicios_50_cinetica_quimica*.pdf`) para evitar duplicados obsoletos. Verificados en Python (`assert len == 30`, `verify_all()`, chequeo de términos excluidos) y revisados visualmente con `pdftoppm`.
+================================================================================
