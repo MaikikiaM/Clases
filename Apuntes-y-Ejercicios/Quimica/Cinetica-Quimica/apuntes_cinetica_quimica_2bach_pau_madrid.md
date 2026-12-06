@@ -273,19 +273,17 @@ En cuestiones teóricas de PAU Madrid, el alumno debe justificar **cada factor**
 
 ### Ejemplo 5 (Resuelto): Ecuación de Arrhenius a dos temperaturas
 
-**Enunciado:** La constante de velocidad de una reacción de primer orden vale $k_1 = 1{,}5 \times 10^{-4}\text{ s}^{-1}$ a $27\,^\circ\text{C}$ y $k_2 = 6{,}0 \times 10^{-3}\text{ s}^{-1}$ a $77\,^\circ\text{C}$. Calcule: a) la energía de activación en $\text{kJ}\cdot\text{mol}^{-1}$; b) el factor preexponencial $A$ con sus unidades. *(Dato: $R = 8{,}314\text{ J}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$; tome $T(\text{K}) = t(^\circ\text{C}) + 273$).*
+**Enunciado:** La constante de velocidad de una reacción de primer orden vale $k_1 = 1{,}5 \times 10^{-4}\text{ s}^{-1}$ a $27\,^\circ\text{C}$ y $k_2 = 6{,}0 \times 10^{-3}\text{ s}^{-1}$ a $77\,^\circ\text{C}$. Calcule: a) la energía de activación en $\text{kJ}\cdot\text{mol}^{-1}$; b) la constante $k_3$ a $50\,^\circ\text{C}$. *(Dato: $R = 8{,}314\text{ J}\cdot\text{mol}^{-1}\cdot\text{K}^{-1}$; tome $T(\text{K}) = t(^\circ\text{C}) + 273$).*
 
 **Resolución:**
 - **a) Conversión a Kelvin (paso obligado):**
   $$T_1 = 27 + 273 = 300\text{ K}, \qquad T_2 = 77 + 273 = 350\text{ K}$$
-  Aplicamos la fórmula de Arrhenius a dos temperaturas:
+  Aplicamos la fórmula de Arrhenius a dos temperaturas (donde la constante $A$ se cancela):
   $$\ln\left(\frac{6{,}0\times 10^{-3}}{1{,}5\times 10^{-4}}\right) = \frac{E_a}{8{,}314}\left(\frac{1}{300} - \frac{1}{350}\right)$$
   $$\ln(40) = \frac{E_a}{8{,}314} \cdot \frac{350 - 300}{300 \cdot 350} \implies 3{,}6889 = \frac{E_a}{8{,}314} \cdot (4{,}7619 \times 10^{-4})$$
   $$E_a = \frac{3{,}6889 \times 8{,}314}{4{,}7619 \times 10^{-4}} \approx 64\,406\text{ J}\cdot\text{mol}^{-1} = 64{,}4\text{ kJ}\cdot\text{mol}^{-1}$$
-- **b) Factor preexponencial $A$:**
-  Despejamos $A$ de $k_1 = A\,e^{-E_a/(RT_1)}$ (¡recordar usar $E_a$ en **Julios**!):
-  $$\frac{E_a}{R\,T_1} = \frac{64\,406}{8{,}314 \times 300} = 25{,}822 \implies A = k_1\,e^{25{,}822} = 1{,}5\times 10^{-4} \cdot (1{,}639 \times 10^{11}) \approx 2{,}46 \times 10^7\text{ s}^{-1}$$
-  *(Observa que $A$ tiene exactamente las mismas unidades que $k$: $\text{s}^{-1}$).*
+- **b) Cálculo de $k_3$ a $50\,^\circ\text{C}$ ($T_3 = 323\text{ K}$):**
+  $$\ln\left(\frac{k_3}{1{,}5\times 10^{-4}}\right) = \frac{64\,406}{8{,}314}\left(\frac{1}{300} - \frac{1}{323}\right) = 1{,}839 \implies k_3 = 1{,}5\times 10^{-4}\,e^{1{,}839} \approx 9{,}43 \times 10^{-4}\text{ s}^{-1}$$
 
 ### Desarrollo del factor 6: Catalizadores (y su relación con el Equilibrio Químico)
 

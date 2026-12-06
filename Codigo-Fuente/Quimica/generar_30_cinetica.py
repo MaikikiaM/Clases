@@ -52,29 +52,6 @@ def svg_conc_time():
 </svg>'''
 
 
-def svg_arrhenius_plot():
-    return '''<svg viewBox="0 0 290 138" width="255" height="122" style="display:block; margin:6pt auto 4pt auto;">
-  <line x1="42" y1="114" x2="274" y2="114" stroke="#000" stroke-width="1.2"/>
-  <line x1="42" y1="114" x2="42" y2="12" stroke="#000" stroke-width="1.2"/>
-  <polygon points="274,114 267,111 267,117" fill="#000"/>
-  <polygon points="42,12 39,19 45,19" fill="#000"/>
-  <text x="158" y="131" font-family="Calibri, Arial" font-size="9.5" text-anchor="middle">1 / T (K⁻¹)</text>
-  <text x="14" y="62" font-family="Calibri, Arial" font-size="9.5" text-anchor="middle" transform="rotate(-90 14,62)">ln k</text>
-  <line x1="42" y1="26" x2="250" y2="104" stroke="#000" stroke-width="1.6"/>
-  <circle cx="94" cy="45.5" r="2.4" fill="#000"/>
-  <circle cx="198" cy="84.5" r="2.4" fill="#000"/>
-  <line x1="94" y1="114" x2="94" y2="45.5" stroke="#666" stroke-width="0.8" stroke-dasharray="2,2"/>
-  <line x1="198" y1="114" x2="198" y2="84.5" stroke="#666" stroke-width="0.8" stroke-dasharray="2,2"/>
-  <line x1="42" y1="45.5" x2="94" y2="45.5" stroke="#666" stroke-width="0.8" stroke-dasharray="2,2"/>
-  <line x1="42" y1="84.5" x2="198" y2="84.5" stroke="#666" stroke-width="0.8" stroke-dasharray="2,2"/>
-  <text x="38" y="29" font-family="Calibri, Arial" font-size="8.5" text-anchor="end">12,0</text>
-  <text x="38" y="48" font-family="Calibri, Arial" font-size="8.5" text-anchor="end">4,5</text>
-  <text x="38" y="87" font-family="Calibri, Arial" font-size="8.5" text-anchor="end">-10,5</text>
-  <text x="94" y="124" font-family="Calibri, Arial" font-size="8.5" text-anchor="middle">1,0·10⁻³</text>
-  <text x="198" y="124" font-family="Calibri, Arial" font-size="8.5" text-anchor="middle">3,0·10⁻³</text>
-</svg>'''
-
-
 def table_html(headers, rows):
     ths = "".join(f"<th>{h}</th>" for h in headers)
     trs = []
@@ -106,12 +83,12 @@ def verify_all():
     assert abs(k2_a2 - 5.51e-3) < 5e-5
     t2_a3 = 1.0 / (1.0/298.0 - (R / 60000.0) * math.log(2.0))
     assert abs(t2_a3 - 306.8) < 0.1
-    assert abs(4.0e10 * math.exp(-80000.0 / (R * 400.0)) - 1.41) < 0.05
-    a5 = 2.5e-3 * math.exp(52000.0 / (R * 310.0))
-    assert abs(a5 / 1e6 - 1.45) < 0.05
+    ea_triple = R * math.log(3.0) / (1.0/293.0 - 1.0/313.0)
+    assert abs(ea_triple / 1000.0 - 41.88) < 0.05
+    k2_combo = 0.50 * math.exp((65000.0 / R) * (1.0/298.0 - 1.0/318.0))
+    assert abs(k2_combo - 2.60) < 0.02
+    assert abs(k2_combo * (0.20**2) * 0.10 - 0.0104) < 0.0002
     assert abs(math.exp(25000.0 / (R * 300.0)) - 22536.0) < 50.0
-    assert abs(7500.0 * R / 1000.0 - 62.355) < 0.02
-    assert abs(math.exp(12.0) - 162754.79) < 5.0
     f1 = math.exp((40000.0 / R) * (1.0/300.0 - 1.0/310.0))
     f2 = math.exp((90000.0 / R) * (1.0/300.0 - 1.0/310.0))
     assert abs(f1 - 1.677) < 0.01 and abs(f2 - 3.20) < 0.02
@@ -293,23 +270,23 @@ exercises = [
         T<sub>2</sub> = 306,8 K &rArr; t<sub>2</sub> = 306,8 &minus; 273 = <b>33,8 &deg;C</b>."""
     },
     {
-        "prompt": """a) Para cierta reacción de primer orden se conoce que A = 4,0 &middot; 10<sup>10</sup> s<sup>&minus;1</sup> y E<sub>a</sub> = 80,0 kJ&middot;mol<sup>&minus;1</sup>. Calcule k a 400 K.<br>
-        b) Otra reacción de primer orden tiene k = 2,5 &middot; 10<sup>&minus;3</sup> s<sup>&minus;1</sup> a 310 K y E<sub>a</sub> = 52,0 kJ&middot;mol<sup>&minus;1</sup>. Calcule su factor preexponencial A con sus unidades. <i>(R = 8,314 J&middot;mol<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup>).</i>""",
-        "solution": f"""a) k = 4,0 &middot; 10<sup>10</sup> &middot; e<sup>&minus;80 000 / (8,314 &middot; 400)</sup> = 4,0 &middot; 10<sup>10</sup> &middot; e<sup>&minus;24,056</sup> = <b>1,41 s<sup>&minus;1</sup></b>.<br>
-        b) A = k &middot; e<sup>E<sub>a</sub>/(RT)</sup> con {frac("52 000","8,314 &middot; 310")} = 20,176 &rArr; A = 2,5 &middot; 10<sup>&minus;3</sup> &middot; e<sup>20,176</sup> = <b>1,45 &middot; 10<sup>6</sup> s<sup>&minus;1</sup></b>."""
+        "prompt": """Una reacción A + 2 B &rarr; C sigue la ley de velocidad v = k[A]<sup>2</sup>[B], con k = 0,50 L<sup>2</sup>&middot;mol<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup> a 25 &deg;C y E<sub>a</sub> = 65,0 kJ&middot;mol<sup>&minus;1</sup>.<br>
+        a) Calcule la velocidad a 25 &deg;C cuando [A] = 0,20 M y [B] = 0,10 M.<br>
+        b) Calcule la constante k y la velocidad con esas mismas concentraciones a 45 &deg;C. <i>(R = 8,314 J&middot;mol<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup>; T(K) = t + 273).</i>""",
+        "solution": f"""a) v<sub>25</sub> = 0,50 &middot; (0,20)<sup>2</sup> &middot; 0,10 = <b>2,0 &middot; 10<sup>&minus;3</sup> mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>.<br>
+        b) Con T<sub>1</sub> = 298 K, T<sub>2</sub> = 318 K y E<sub>a</sub> = 65 000 J/mol: ln({frac("k<sub>2</sub>","0,50")}) = {frac("65 000","8,314")}({frac("1","298")} &minus; {frac("1","318")}) = 1,650.<br>
+        Luego k<sub>2</sub> = 0,50 &middot; e<sup>1,650</sup> = <b>2,60 L<sup>2</sup>&middot;mol<sup>&minus;2</sup>&middot;s<sup>&minus;1</sup></b>, y v<sub>45</sub> = 2,60 &middot; (0,20)<sup>2</sup> &middot; 0,10 = <b>0,0104 mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>."""
     },
     {
-        "prompt": """a) A 300 K, una reacción sin catalizar tiene E<sub>a</sub> = 75,0 kJ&middot;mol<sup>&minus;1</sup>. Al añadir un catalizador (sin alterar A), el parámetro E<sub>a</sub> en Arrhenius baja a 50,0 kJ&middot;mol<sup>&minus;1</sup>. ¿Cuántas veces aumenta la velocidad?<br>
+        "prompt": """a) A 300 K, una reacción sin catalizar tiene E<sub>a</sub> = 75,0 kJ&middot;mol<sup>&minus;1</sup>. Al añadir un catalizador (sin alterar la constante A de Arrhenius), E<sub>a</sub> baja a 50,0 kJ&middot;mol<sup>&minus;1</sup>. ¿Cuántas veces aumenta la velocidad?<br>
         b) Se comparan dos reacciones R1 (E<sub>a,1</sub> = 40,0 kJ/mol) y R2 (E<sub>a,2</sub> = 90,0 kJ/mol) al pasar de 300 K a 310 K. ¿Cuál aumenta más proporcionalmente su k? <i>(R = 8,314 J&middot;mol<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup>).</i>""",
-        "solution": f"""a) {frac("k<sub>cat</sub>","k<sub>no cat</sub>")} = e<sup>(75 000 &minus; 50 000)/(8,314 &middot; 300)</sup> = e<sup>10,023</sup> &approx; <b>2,25 &middot; 10<sup>4</sup> veces</b>.<br>
+        "solution": f"""a) Al dividirse ambas constantes se cancela A: {frac("k<sub>cat</sub>","k<sub>no cat</sub>")} = e<sup>(75 000 &minus; 50 000)/(8,314 &middot; 300)</sup> = e<sup>10,023</sup> &approx; <b>2,25 &middot; 10<sup>4</sup> veces</b>.<br>
         b) Con {frac("1","300")} &minus; {frac("1","310")} = 1,0753 &middot; 10<sup>&minus;4</sup> K<sup>&minus;1</sup>: R1 sube un factor <b>1,68</b> y R2 un factor <b>3,20</b>. Es más sensible la de <b>mayor E<sub>a</sub> (R2)</b>."""
     },
     {
-        "prompt": f"""La gráfica muestra la representación lineal de Arrhenius (ln k frente a 1/T) para una reacción de orden 1.{svg_arrhenius_plot()}
-        a) Calcule la pendiente de la recta y obtenga E<sub>a</sub> en kJ&middot;mol<sup>&minus;1</sup>.<br>
-        b) Determine el factor preexponencial A en s<sup>&minus;1</sup>. <i>(R = 8,314 J&middot;mol<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup>).</i>""",
-        "solution": f"""a) Pendiente = {frac("&minus;10,5 &minus; 4,5","3,0&middot;10<sup>&minus;3</sup> &minus; 1,0&middot;10<sup>&minus;3</sup>")} = {frac("&minus;15,0","2,0&middot;10<sup>&minus;3</sup>")} = &minus;7500 K = &minus;{frac("E<sub>a</sub>","R")} &rArr; E<sub>a</sub> = 7500 &middot; 8,314 = 62 355 J/mol = <b>62,4 kJ&middot;mol<sup>&minus;1</sup></b>.<br>
-        b) Ordenada en el origen (1/T = 0): ln A = 12,0 &rArr; A = e<sup>12,0</sup> &approx; <b>1,63 &middot; 10<sup>5</sup> s<sup>&minus;1</sup></b>."""
+        "prompt": """Para una reacción química, al elevar la temperatura de 20 &deg;C a 40 &deg;C manteniendo iguales las concentraciones iniciales, la velocidad se triplica. Calcule E<sub>a</sub> en kJ&middot;mol<sup>&minus;1</sup>. <i>(R = 8,314 J&middot;mol<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup>; T(K) = t(&deg;C) + 273).</i>""",
+        "solution": f"""A concentraciones iguales, {frac("v<sub>2</sub>","v<sub>1</sub>")} = {frac("k<sub>2</sub>","k<sub>1</sub>")} = 3 (la constante A se cancela). Con T<sub>1</sub> = 293 K y T<sub>2</sub> = 313 K:<br>
+        ln 3 = {frac("E<sub>a</sub>","8,314")}({frac("1","293")} &minus; {frac("1","313")}) &rArr; 1,0986 = {frac("E<sub>a</sub>","8,314")} &middot; 2,1809 &middot; 10<sup>&minus;4</sup> &rArr; E<sub>a</sub> = 41 883 J/mol = <b>41,9 kJ&middot;mol<sup>&minus;1</sup></b>."""
     },
 
     # --- BLOQUE 5: JUSTIFICACIONES ARRHENIUS Y CUESTIONES V/F PURAS (4) ---
@@ -320,9 +297,9 @@ exercises = [
     },
     {
         "prompt": """a) Justifique mediante la ecuación de Arrhenius qué le ocurre a k y a v si la temperatura desciende de 50 &deg;C a 10 &deg;C.<br>
-        b) ¿Qué representa el parámetro A en k = A&middot;e<sup>&minus;E<sub>a</sub>/(RT)</sup>, qué unidades tiene y qué representa el factor exponencial e<sup>&minus;E<sub>a</sub>/(RT)</sup> respecto a la energía cinética?""",
+        b) En la ecuación de Arrhenius k = A&middot;e<sup>&minus;E<sub>a</sub>/(RT)</sup>, ¿cómo se trata el parámetro A y qué indica el factor exponencial e<sup>&minus;E<sub>a</sub>/(RT)</sup> respecto a la energía cinética?""",
         "solution": """a) Si T&darr; &rArr; E<sub>a</sub>/(RT)&uarr; &rArr; &minus;E<sub>a</sub>/(RT) se hace más negativo &rArr; disminuye e<sup>&minus;E<sub>a</sub>/(RT)</sup> &rArr; <b>disminuye k</b> y <b>disminuye v</b>.<br>
-        b) A es el <b>factor de frecuencia</b> (mismas unidades que k; frecuencia de choques con orientación favorable). El término e<sup>&minus;E<sub>a</sub>/(RT)</sup> da la <b>fracción de choques</b> cuya energía cinética supera la barrera (compara E<sub>a</sub> con la escala térmica RT)."""
+        b) A se trata siempre como una <b>constante</b> propia de cada reacción (factor de frecuencia, que se cancela al comparar dos temperaturas). El término e<sup>&minus;E<sub>a</sub>/(RT)</sup> indica la <b>fracción de choques</b> con energía cinética suficiente para superar la barrera (compara E<sub>a</sub> con la escala térmica RT)."""
     },
     {
         "prompt": """a) Un alumno calcula E<sub>a</sub> en Arrhenius metiendo T<sub>1</sub> = 25 &deg;C, T<sub>2</sub> = 50 &deg;C y R = 0,082 atm&middot;L&middot;mol<sup>&minus;1</sup>&middot;K<sup>&minus;1</sup>. Señale los dos errores graves y cómo corregirlo.<br>

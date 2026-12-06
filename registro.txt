@@ -1780,3 +1780,9 @@ NOTA (06/12/2026 - 12:13):
   * [06/12/2026 12:12]: "y con eso entonces hazme un resumen de los conetenidos de los ejercicios extenso"
 - Respuesta: Resumen extenso y estructurado de los 30 ejercicios finales de Cinética Química (`ejercicios_30_cinetica_quimica.pdf`), organizado por bloques temáticos con el número exacto de cada ejercicio (#1–#30), los conceptos evaluados, las fórmulas/procedimientos exigidos sin integrales y las trampas específicas de PAU Madrid / CEU que entrena cada uno.
 ================================================================================
+
+NOTA (06/12/2026 - 12:31):
+- Prompts literales del usuario:
+  * [06/12/2026 12:30]: "No quiero que los valores de A aparezcan. Debe ser tratada como una constante siempre. El ejercicio 2 ademas es una putisima fumada pq nunca sale NADA aso"
+- Acciones y respuesta: Eliminados todos los valores numéricos y cálculos del parámetro $A$ (tanto en los ejercicios #2, #10b y #13 de `generar_30_cinetica.py` como en el Ejemplo 5 de `apuntes_cinetica_quimica_2bach_pau_madrid.tex` y `.md`) y retirada la gráfica linealizada $\ln k$ frente a $1/T$ (`svg_arrhenius_plot`), tratando $A$ siempre como constante simbólica que se cancela entre dos temperaturas. Reemplazado #2 por cálculo clásico PAU de $E_a$ cuando la velocidad se triplica entre $20\,^\circ\text{C}$ y $40\,^\circ\text{C}$ ($41{,}9\text{ kJ/mol}$), #13 por ejercicio combinado de ley de velocidad + Arrhenius sin valores de $A$ ($v=k[A]^2[B]$ a $25\,^\circ\text{C}$ y $45\,^\circ\text{C}$), y el apartado b) del Ejemplo 5 de los apuntes por cálculo de $k_3$ a $50\,^\circ\text{C}$. Recompilados los 3 PDFs, inspeccionado visualmente y sincronizado con GitHub.
+================================================================================
