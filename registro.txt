@@ -1738,3 +1738,9 @@ NOTA (06/12/2026 - 11:33):
   * [06/12/2026 11:32]: "esta perfecto todo menos lo de las presiones parciales"
 - Acciones y respuesta: Sustituido el ejercicio #6 (presiones parciales en atm) por un ejercicio clásico PAU Madrid en disolución acuosa con molaridades ($\mathrm{S_2O_8^{2-}} + 3\,\mathrm{I^-} \to 2\,\mathrm{SO_4^{2-}} + \mathrm{I_3^-}$, órdenes $1$ y $1$, $k = 8{,}75\cdot 10^{-3}\text{ L}\cdot\text{mol}^{-1}\cdot\text{s}^{-1}$ y velocidad de formación de $\mathrm{SO_4^{2-}}$). Verificado en Python (`verify_all()`), recompilados `ejercicios_50_cinetica_quimica.pdf` (6 págs., 283.469 bytes) y `ejercicios_50_cinetica_quimica_resueltos.pdf` (12 págs., 575.051 bytes) e inspeccionado visualmente (`stu-1.png`, `sol-01.png`).
 ================================================================================
+
+NOTA (06/12/2026 - 11:36):
+- Prompts literales del usuario:
+  * [06/12/2026 11:35]: "si lo bajamos a 30 ejercicios se ìerde contenido?"
+- Respuesta: Análisis de cobertura: al reducir de 50 a 30 ejercicios no se pierde ningún tipo ni variante conceptual o de cálculo (hay unos ~28-30 casos distintos y los otros ~20 son repetición con distintos números para coger soltura en tablas y Arrhenius). Propuesta de reparto exacto en 30 ejercicios (5 de velocidad media/estequiometría/gráfica, 11 de ley de velocidad/tablas/unidades/V-P, 4 de 6 factores/colisiones/catalizadores, 6 de Arrhenius y 4 de justificaciones/V-F) manteniendo todas las variantes únicas y dejando la decisión al usuario.
+================================================================================
