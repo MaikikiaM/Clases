@@ -12,28 +12,43 @@ def frac(num, den):
 
 
 def svg_conc_time():
-    return '''<svg viewBox="0 0 300 142" width="265" height="126" style="display:block; margin:6pt auto 4pt auto;">
-  <line x1="38" y1="120" x2="285" y2="120" stroke="#000" stroke-width="1.2"/>
-  <line x1="38" y1="120" x2="38" y2="12" stroke="#000" stroke-width="1.2"/>
+    # Curva exacta [A](t) = 0.80 / (1 + 0.05 * t) para t en [0, 80]
+    def x_px(t):
+        return 42.0 + (t / 80.0) * 230.0
+
+    def y_px(c):
+        return 120.0 - (c / 0.80) * 100.0
+
+    pts = " ".join(
+        f"{x_px(t):.1f},{y_px(0.80 / (1.0 + 0.05 * t)):.1f}"
+        for t in range(0, 81, 2)
+    )
+    x0, y0 = x_px(0), y_px(0.80)
+    xt_end, yt_end = x_px(20), y_px(0.0)
+    x1, y1 = x_px(20), y_px(0.40)
+    x2, y2 = x_px(60), y_px(0.20)
+    return f'''<svg viewBox="0 0 300 144" width="265" height="128" style="display:block; margin:6pt auto 4pt auto;">
+  <line x1="42" y1="120" x2="285" y2="120" stroke="#000" stroke-width="1.2"/>
+  <line x1="42" y1="120" x2="42" y2="12" stroke="#000" stroke-width="1.2"/>
   <polygon points="285,120 278,117 278,123" fill="#000"/>
-  <polygon points="38,12 35,19 41,19" fill="#000"/>
-  <text x="162" y="136" font-family="Calibri, Arial" font-size="9.5" text-anchor="middle">t (s)</text>
+  <polygon points="42,12 39,19 45,19" fill="#000"/>
+  <text x="164" y="138" font-family="Calibri, Arial" font-size="9.5" text-anchor="middle">t (s)</text>
   <text x="14" y="66" font-family="Calibri, Arial" font-size="9.5" text-anchor="middle" transform="rotate(-90 14,66)">[A] (mol/L)</text>
-  <path d="M 38,24 Q 105,86 270,110" fill="none" stroke="#000" stroke-width="1.6"/>
-  <line x1="38" y1="24" x2="106" y2="120" stroke="#000" stroke-width="1.0" stroke-dasharray="3,2"/>
-  <line x1="88" y1="62" x2="210" y2="103" stroke="#000" stroke-width="1.1"/>
-  <circle cx="88" cy="62" r="2.3" fill="#000"/>
-  <circle cx="210" cy="103" r="2.3" fill="#000"/>
-  <line x1="88" y1="120" x2="88" y2="62" stroke="#666" stroke-width="0.8" stroke-dasharray="2,2"/>
-  <line x1="210" y1="120" x2="210" y2="103" stroke="#666" stroke-width="0.8" stroke-dasharray="2,2"/>
-  <line x1="38" y1="62" x2="88" y2="62" stroke="#666" stroke-width="0.8" stroke-dasharray="2,2"/>
-  <line x1="38" y1="103" x2="210" y2="103" stroke="#666" stroke-width="0.8" stroke-dasharray="2,2"/>
-  <text x="34" y="27" font-family="Calibri, Arial" font-size="8.5" text-anchor="end">0,80</text>
-  <text x="34" y="65" font-family="Calibri, Arial" font-size="8.5" text-anchor="end">0,45</text>
-  <text x="34" y="106" font-family="Calibri, Arial" font-size="8.5" text-anchor="end">0,15</text>
-  <text x="88" y="130" font-family="Calibri, Arial" font-size="8.5" text-anchor="middle">20</text>
-  <text x="210" y="130" font-family="Calibri, Arial" font-size="8.5" text-anchor="middle">80</text>
-  <text x="112" y="114" font-family="Calibri, Arial" font-size="8.5">Tangente en t=0</text>
+  <polyline points="{pts}" fill="none" stroke="#000" stroke-width="1.7"/>
+  <line x1="{x0:.1f}" y1="{y0:.1f}" x2="{xt_end:.1f}" y2="{yt_end:.1f}" stroke="#000" stroke-width="1.0" stroke-dasharray="3,2"/>
+  <line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="#000" stroke-width="1.15"/>
+  <circle cx="{x1:.1f}" cy="{y1:.1f}" r="2.4" fill="#000"/>
+  <circle cx="{x2:.1f}" cy="{y2:.1f}" r="2.4" fill="#000"/>
+  <line x1="{x1:.1f}" y1="120" x2="{x1:.1f}" y2="{y1:.1f}" stroke="#666" stroke-width="0.8" stroke-dasharray="2,2"/>
+  <line x1="{x2:.1f}" y1="120" x2="{x2:.1f}" y2="{y2:.1f}" stroke="#666" stroke-width="0.8" stroke-dasharray="2,2"/>
+  <line x1="42" y1="{y1:.1f}" x2="{x1:.1f}" y2="{y1:.1f}" stroke="#666" stroke-width="0.8" stroke-dasharray="2,2"/>
+  <line x1="42" y1="{y2:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="#666" stroke-width="0.8" stroke-dasharray="2,2"/>
+  <text x="38" y="{y0+3:.1f}" font-family="Calibri, Arial" font-size="8.5" text-anchor="end">0,80</text>
+  <text x="38" y="{y1+3:.1f}" font-family="Calibri, Arial" font-size="8.5" text-anchor="end">0,40</text>
+  <text x="38" y="{y2+3:.1f}" font-family="Calibri, Arial" font-size="8.5" text-anchor="end">0,20</text>
+  <text x="{x1:.1f}" y="130" font-family="Calibri, Arial" font-size="8.5" text-anchor="middle">20</text>
+  <text x="{x2:.1f}" y="130" font-family="Calibri, Arial" font-size="8.5" text-anchor="middle">60</text>
+  <text x="{xt_end+4:.1f}" y="114" font-family="Calibri, Arial" font-size="8.5">Tangente en t=0</text>
 </svg>'''
 
 
@@ -134,10 +149,10 @@ exercises = [
     },
     {
         "prompt": f"""La gráfica representa [A] frente al tiempo para la reacción 2 A(g) &rarr; B(g).{svg_conc_time()}
-        a) Calcule la velocidad media de desaparición de A y la velocidad media de reacción entre t = 20 s y t = 80 s.<br>
+        a) Calcule la velocidad media de desaparición de A y la velocidad media de reacción entre t = 20 s y t = 60 s.<br>
         b) Explique cómo se halla gráficamente la velocidad instantánea en t = 0 s y por qué la velocidad disminuye con el tiempo.""",
-        "solution": f"""a) v<sub>des</sub>(A) = &minus;{frac("0,15 &minus; 0,45","80 &minus; 20")} = <b>5,0 &middot; 10<sup>&minus;3</sup> mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>; &nbsp; v&#772; = {frac("5,0 &middot; 10<sup>&minus;3</sup>","2")} = <b>2,5 &middot; 10<sup>&minus;3</sup> mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>.<br>
-        b) Es el valor absoluto de la pendiente de la recta <b>tangente</b> a la curva en t = 0 (dividida por 2 para la global). Disminuye al avanzar el tiempo porque baja [A] y con ella el número de choques eficaces por segundo."""
+        "solution": f"""a) v<sub>des</sub>(A) = &minus;{frac("0,20 &minus; 0,40","60 &minus; 20")} = <b>5,0 &middot; 10<sup>&minus;3</sup> mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>; &nbsp; v&#772; = {frac("5,0 &middot; 10<sup>&minus;3</sup>","2")} = <b>2,5 &middot; 10<sup>&minus;3</sup> mol&middot;L<sup>&minus;1</sup>&middot;s<sup>&minus;1</sup></b>.<br>
+        b) Es el valor absoluto de la pendiente de la recta <b>tangente</b> a la curva en t = 0 (dividida por 2 para la global; en la gráfica: 0,80/20 = 0,040 M&middot;s<sup>&minus;1</sup> de desaparición, luego v<sub>0</sub> = 0,020 M&middot;s<sup>&minus;1</sup>). Disminuye al avanzar el tiempo porque baja [A] y con ella el número de choques eficaces por segundo."""
     },
     {
         "prompt": f"""En la reacción 2 N<sub>2</sub>O<sub>5</sub>(g) &rarr; 4 NO<sub>2</sub>(g) + O<sub>2</sub>(g), un alumno escribe: &laquo;v = {frac("&Delta;[N<sub>2</sub>O<sub>5</sub>]","&Delta;t")} = &minus;0,020 mol/s&raquo;. Indique los tres errores cometidos y escriba la expresión correcta.""",

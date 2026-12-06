@@ -1756,3 +1756,9 @@ NOTA (06/12/2026 - 11:47):
   * [06/12/2026 11:47]: "antes de los dos puntos pon: "(es el nombre formal de la teoría, pero es lo de siempre)"" [con captura de "Justifique usando la Teoría de Colisiones por qué:"]
 - Acciones y respuesta: Añadida la aclaración `(es el nombre formal de la teoría, pero es lo de siempre)` antes de los dos puntos en el ejercicio #3 de `Codigo-Fuente/Quimica/generar_30_cinetica.py`, recompilados `ejercicios_30_cinetica_quimica.pdf` y `ejercicios_30_cinetica_quimica_resueltos.pdf`, verificado visualmente y sincronizado con GitHub.
 ================================================================================
+
+NOTA (06/12/2026 - 11:48):
+- Prompts literales del usuario:
+  * [06/12/2026 11:48]: "esta gráfica no está mal?" [con captura de la gráfica del ejercicio 7]
+- Acciones y respuesta: Confirmado el fallo geométrico en `svg_conc_time()` (la curva Bézier aproximada no pasaba por los dos puntos marcados ni respetaba la pendiente exacta en $t=0$) y reemplazada por la curva matemática exacta $[A](t) = \frac{0{,}80}{1+0{,}05\,t}$ muestreada punto a punto para $t\in[0,80]\text{ s}$, con puntos exactos en $(20\text{ s},\;0{,}40\text{ M})$ y $(60\text{ s},\;0{,}20\text{ M})$, secante exacta sobre ellos y tangente exacta en $t=0$ cortando el eje en $t=20\text{ s}$. Recompilados ambos PDFs, revisado visualmente (`stu-1.png`) y sincronizado con GitHub.
+================================================================================
