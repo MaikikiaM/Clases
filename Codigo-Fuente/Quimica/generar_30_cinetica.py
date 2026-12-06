@@ -314,8 +314,8 @@ exercises = [
 
     # --- BLOQUE 5: JUSTIFICACIONES ARRHENIUS Y CUESTIONES V/F PURAS (4) ---
     {
-        "prompt": """Justifique de forma rigurosa (combinando la distribución de Maxwell-Boltzmann y la ecuación de Arrhenius) por qué un pequeño aumento de temperatura acelera notablemente una reacción química.""",
-        "solution": """1) <b>Maxwell-Boltzmann:</b> al subir T, la curva de energías cinéticas se aplana y se desplaza hacia energías mayores, multiplicando exponencialmente la fracción de moléculas con energía cinética suficiente (no basta con que choquen ligeramente más rápido).<br>
+        "prompt": """Justifique mediante la ecuación de Arrhenius y la teoría de colisiones por qué un aumento de temperatura acelera notablemente una reacción química.""",
+        "solution": """1) <b>Teoría de colisiones:</b> al subir T aumenta la energía cinética media de las moléculas, por lo que chocan con más frecuencia y, sobre todo, aumenta mucho la proporción de choques con energía suficiente.<br>
         2) <b>Arrhenius (k = A&middot;e<sup>&minus;E<sub>a</sub>/(RT)</sup>):</b> si T&uarr; &rArr; E<sub>a</sub>/(RT)&darr; &rArr; &minus;E<sub>a</sub>/(RT) se hace menos negativo &rArr; e<sup>&minus;E<sub>a</sub>/(RT)</sup>&uarr; &rArr; k&uarr; &rArr; v&uarr;."""
     },
     {

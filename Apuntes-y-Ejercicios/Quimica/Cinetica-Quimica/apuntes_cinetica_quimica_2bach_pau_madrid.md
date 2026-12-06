@@ -253,11 +253,11 @@ En cuestiones teóricas de PAU Madrid, el alumno debe justificar **cada factor**
 2. **Estado de agregación y superficie de contacto (grado de división):** Las reacciones en fase gaseosa o disolución son más rápidas que con sólidos compactos por la movilidad de partículas. En sistemas heterogéneos, pulverizar un sólido aumenta la superficie expuesta $\implies$ aumenta la frecuencia de choques en la interfase $\implies$ aumenta $v$ (sin cambiar $k$).
 3. **Concentración de los reactivos:** Al aumentar $[A]$, hay más moléculas por unidad de volumen $\implies$ mayor frecuencia de choques eficaces $\implies$ aumenta $v$ (si $\alpha > 0$). **$k$ NO cambia.**
 4. **Presión (en sistemas gaseosos a $T$ constante):** Aumentar $P$ reduciendo el volumen $V$ comprime el gas y eleva la concentración molar ($[A] = n_A/V = P_A/(RT)$), aumentando los choques por segundo y $v$ (sin cambiar $k$). Añadir un gas inerte a $V$ constante **no cambia** las concentraciones ni $v$.
-5. **Temperatura (Ecuación de Arrhenius y Maxwell-Boltzmann):** al subir $T$, aumenta exponencialmente la fracción de moléculas con $E \ge E_a$, disparando $k$ y $v$ (desarrollado a continuación).
+5. **Temperatura (Ecuación de Arrhenius y colisiones):** al subir $T$, aumenta exponencialmente la fracción de moléculas con $E \ge E_a$, disparando $k$ y $v$ (desarrollado a continuación).
 6. **Catalizadores:** abren un mecanismo alternativo con menor $E_a$ y se recuperan químicamente inalterados; aumentan $k$ y $v$ sin alterar $\Delta H$ ni $K_c$ (desarrollado en el punto 6 inferior).
 
-### Desarrollo del factor 5: Temperatura (Maxwell-Boltzmann y Arrhenius)
-   - **¿Por qué un pequeño aumento de $T$ dispara tanto la velocidad?** (No basta decir *"las moléculas se mueven más rápido"*): Al aumentar $T$, la curva de distribución de energías cinéticas de **Maxwell-Boltzmann** se ensancha y se desplaza hacia energías mayores, haciendo que **aumente exponencialmente la fracción de moléculas con energía igual o superior a $E_a$**, lo que multiplica drásticamente los choques eficaces.
+### Desarrollo del factor 5: Temperatura y Ecuación de Arrhenius
+   - **¿Por qué un pequeño aumento de $T$ dispara tanto la velocidad?** (No basta decir *"las moléculas se mueven más rápido"*): Al aumentar $T$, crece la energía cinética media y la curva de energías se desplaza hacia valores mayores, haciendo que **aumente exponencialmente la fracción de moléculas con energía igual o superior a $E_a$**, lo que multiplica los choques eficaces.
    - **Ecuación de Arrhenius:**
      $$k = A \cdot e^{-\frac{E_a}{R\cdot T}}$$
      - $A$: factor de frecuencia o preexponencial (mismas unidades que $k$; engloba la frecuencia total de colisiones y la probabilidad de orientación adecuada).
@@ -408,5 +408,5 @@ $$\ln\left(\frac{[A]_0/2}{[A]_0}\right) = -k\,t_{1/2} \implies \ln\left(\frac{1}
 | **1. Velocidad y estequiometría** | 15 min | Distinguir $v_{\text{reacción}}$ de $v_{\text{especie}}$, unidades y paso moles $\to$ molaridad. | Ejemplo 1 (tablero) + lectura de gráfica $[R](t)$. |
 | **2. Ley de velocidad y tablas** | 25 min | Plantear $v = k[A]^\alpha[B]^\beta$, hallar órdenes sin integrales, deducir unidades de $k$ y cambios de volumen. | Ejemplos 2 y 3 (hacer que el alumno resuelva el segundo solo). |
 | **3. Colisiones, perfiles y catálisis** | 15 min | Dibujar perfiles exo/endo, relación $\Delta H = E_{a,\text{dir}} - E_{a,\text{inv}}$, efecto del catalizador sobre $E_a$ y no sobre $K_c$. | Ejemplo 4 + 4 cuestiones V/F rápidas orales. |
-| **4. Arrhenius y temperatura** | 15 min | Maxwell-Boltzmann cualitativo, cadena lógica de Arrhenius y paso obligado a $\text{K}$ y $\text{J}\cdot\text{mol}^{-1}$. | Ejemplo 5 (cálculo de $E_a$ con calculadora). |
+| **4. Arrhenius y temperatura** | 15 min | Efecto de $T$ en choques eficaces, cadena lógica de Arrhenius y paso obligado a $\text{K}$ y $\text{J}\cdot\text{mol}^{-1}$. | Ejemplo 5 (cálculo de $E_a$ con calculadora). |
 | **5. Mecanismos (+ ampliación CEU)** | 15 min | Etapa lenta, intermedio vs. catalizador; solo si lo da en clase, tabla cerrada de orden 0/1/2 y $t_{1/2}$. | Ejemplo 6 (y Ejemplo 7 si lo ve en su colegio). |

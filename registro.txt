@@ -1768,3 +1768,9 @@ NOTA (06/12/2026 - 11:54):
   * [06/12/2026 11:54]: "los tipos de catalisis nunca salen en pau tio" [con captura del ejercicio 30]
 - Acciones y respuesta: Eliminada la distinción entre catálisis homogénea, heterogénea y enzimática del apartado 30a) en `Codigo-Fuente/Quimica/generar_30_cinetica.py`, dejándolo centrado únicamente en qué es un catalizador positivo/inhibidor y su efecto sobre $k$ y $v$ sin consumirse. Recompilados ambos PDFs y sincronizado con GitHub.
 ================================================================================
+
+NOTA (06/12/2026 - 12:02):
+- Prompts literales del usuario:
+  * [06/12/2026 12:01]: "Como cojones metes Maxwell-Boltzman? No te has enterado que es nivel segundo bach oq"
+- Acciones y respuesta: Eliminadas todas las referencias a "Maxwell-Boltzmann" tanto del ejercicio #29 en `Codigo-Fuente/Quimica/generar_30_cinetica.py` (sustituido por justificación estándar PAU con teoría de colisiones y Arrhenius) como de los apuntes (`apuntes_cinetica_quimica_2bach_pau_madrid.tex`, `.md` y `.pdf`). Recompilados los 3 PDFs (`ejercicios_30_cinetica_quimica.pdf`, `ejercicios_30_cinetica_quimica_resueltos.pdf` y `apuntes_cinetica_quimica_2bach_pau_madrid.pdf`), comprobado `Select-String` sin coincidencias y sincronizado con GitHub.
+================================================================================
