@@ -268,10 +268,10 @@ exercises = [
         b) Para que un choque sea <b>eficaz</b> debe cumplir dos condiciones simultáneas: tener <b>energía suficiente</b> para romper los enlaces iniciales y producirse con la <b>orientación espacial adecuada</b>."""
     },
     {
-        "prompt": """a) Explique qué es un catalizador positivo, qué es un inhibidor y distinga con un ejemplo entre catálisis homogénea, heterogénea y enzimática.<br>
+        "prompt": """a) Explique qué es un catalizador (positivo y negativo/inhibidor) y cómo afecta a la constante cinética k y a la velocidad de reacción.<br>
         b) Indique qué le ocurre a la velocidad de CaCO<sub>3</sub>(s) + 2 HCl(ac) &rarr; CaCl<sub>2</sub>(ac) + CO<sub>2</sub>(g) + H<sub>2</sub>O(l) si se pulveriza el mármol, si sube [HCl] o si se enfría en hielo a 0 &deg;C.""",
-        "solution": """a) Un catalizador positivo acelera la reacción y se recupera inalterado; un inhibidor la frena. Catálisis <b>homogénea</b>: misma fase (I<sup>&minus;</sup>(ac) con H<sub>2</sub>O<sub>2</sub>(ac)); <b>heterogénea</b>: distinta fase por adsorción (Pt en gases); <b>enzimática</b>: enzimas (catalasa).<br>
-        b) Pulverizar el mármol: <b>aumenta v</b>; subir [HCl]: <b>aumenta v</b>; enfriar a 0 &deg;C: <b>disminuye v</b> (baja k)."""
+        "solution": """a) Un <b>catalizador positivo</b> acelera la reacción aumentando la constante cinética k (y por tanto v) sin consumirse en el proceso global; un <b>inhibidor (catalizador negativo)</b> hace lo contrario, frenando la reacción.<br>
+        b) Pulverizar el mármol: <b>aumenta v</b> (mayor superficie de contacto); subir [HCl]: <b>aumenta v</b> (mayor concentración); enfriar a 0 &deg;C: <b>disminuye v</b> (baja k según Arrhenius)."""
     },
 
     # --- BLOQUE 4: ECUACIÓN DE ARRHENIUS (CÁLCULOS) (6) ---
