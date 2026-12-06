@@ -1750,3 +1750,9 @@ NOTA (06/12/2026 - 11:40):
   * [06/12/2026 11:37]: "Pues si, bajemoslo a 30"
 - Acciones y respuesta: Compactada la batería manteniendo el 100 % de los casos y variantes únicas (sin repeticiones mecánicas ni temas excluidos) en `Codigo-Fuente/Quimica/generar_30_cinetica.py`, generando `ejercicios_30_cinetica_quimica.pdf` (5 págs. A4, 217.932 bytes) y `ejercicios_30_cinetica_quimica_resueltos.pdf` (8 págs. A4, 424.312 bytes), y retirados los archivos previos de 50 ejercicios (`generar_50_cinetica.py` y `ejercicios_50_cinetica_quimica*.pdf`) para evitar duplicados obsoletos. Verificados en Python (`assert len == 30`, `verify_all()`, chequeo de términos excluidos) y revisados visualmente con `pdftoppm`.
 ================================================================================
+
+NOTA (06/12/2026 - 11:47):
+- Prompts literales del usuario:
+  * [06/12/2026 11:47]: "antes de los dos puntos pon: "(es el nombre formal de la teoría, pero es lo de siempre)"" [con captura de "Justifique usando la Teoría de Colisiones por qué:"]
+- Acciones y respuesta: Añadida la aclaración `(es el nombre formal de la teoría, pero es lo de siempre)` antes de los dos puntos en el ejercicio #3 de `Codigo-Fuente/Quimica/generar_30_cinetica.py`, recompilados `ejercicios_30_cinetica_quimica.pdf` y `ejercicios_30_cinetica_quimica_resueltos.pdf`, verificado visualmente y sincronizado con GitHub.
+================================================================================

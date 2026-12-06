@@ -246,7 +246,7 @@ exercises = [
         b) Se refiere al tipo de enlaces a romper/reorganizar: los iones Ag<sup>+</sup> y Cl<sup>&minus;</sup> ya están disueltos y libres (choque inmediato sin enlaces covalentes que romper), mientras que oxidar hierro sólido exige romper enlaces metálicos y covalentes del O<sub>2</sub> en la superficie."""
     },
     {
-        "prompt": """Justifique usando la Teoría de Colisiones por qué:<br>
+        "prompt": """Justifique usando la Teoría de Colisiones por qué (es el nombre formal de la teoría, pero es lo de siempre):<br>
         a) Un aumento de la concentración de reactivos aumenta la velocidad de reacción.<br>
         b) No todos los choques entre moléculas de reactivos producen reacción química.""",
         "solution": """a) Al aumentar la concentración hay más partículas por unidad de volumen, lo que incrementa la <b>frecuencia total de choques</b> por segundo y, por tanto, el número de choques eficaces por segundo.<br>
