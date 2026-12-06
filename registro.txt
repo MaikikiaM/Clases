@@ -1774,3 +1774,9 @@ NOTA (06/12/2026 - 12:02):
   * [06/12/2026 12:01]: "Como cojones metes Maxwell-Boltzman? No te has enterado que es nivel segundo bach oq"
 - Acciones y respuesta: Eliminadas todas las referencias a "Maxwell-Boltzmann" tanto del ejercicio #29 en `Codigo-Fuente/Quimica/generar_30_cinetica.py` (sustituido por justificación estándar PAU con teoría de colisiones y Arrhenius) como de los apuntes (`apuntes_cinetica_quimica_2bach_pau_madrid.tex`, `.md` y `.pdf`). Recompilados los 3 PDFs (`ejercicios_30_cinetica_quimica.pdf`, `ejercicios_30_cinetica_quimica_resueltos.pdf` y `apuntes_cinetica_quimica_2bach_pau_madrid.pdf`), comprobado `Select-String` sin coincidencias y sincronizado con GitHub.
 ================================================================================
+
+NOTA (06/12/2026 - 12:13):
+- Prompts literales del usuario:
+  * [06/12/2026 12:12]: "y con eso entonces hazme un resumen de los conetenidos de los ejercicios extenso"
+- Respuesta: Resumen extenso y estructurado de los 30 ejercicios finales de Cinética Química (`ejercicios_30_cinetica_quimica.pdf`), organizado por bloques temáticos con el número exacto de cada ejercicio (#1–#30), los conceptos evaluados, las fórmulas/procedimientos exigidos sin integrales y las trampas específicas de PAU Madrid / CEU que entrena cada uno.
+================================================================================
