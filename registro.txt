@@ -1786,3 +1786,18 @@ NOTA (06/12/2026 - 12:31):
   * [06/12/2026 12:30]: "No quiero que los valores de A aparezcan. Debe ser tratada como una constante siempre. El ejercicio 2 ademas es una putisima fumada pq nunca sale NADA aso"
 - Acciones y respuesta: Eliminados todos los valores numéricos y cálculos del parámetro $A$ (tanto en los ejercicios #2, #10b y #13 de `generar_30_cinetica.py` como en el Ejemplo 5 de `apuntes_cinetica_quimica_2bach_pau_madrid.tex` y `.md`) y retirada la gráfica linealizada $\ln k$ frente a $1/T$ (`svg_arrhenius_plot`), tratando $A$ siempre como constante simbólica que se cancela entre dos temperaturas. Reemplazado #2 por cálculo clásico PAU de $E_a$ cuando la velocidad se triplica entre $20\,^\circ\text{C}$ y $40\,^\circ\text{C}$ ($41{,}9\text{ kJ/mol}$), #13 por ejercicio combinado de ley de velocidad + Arrhenius sin valores de $A$ ($v=k[A]^2[B]$ a $25\,^\circ\text{C}$ y $45\,^\circ\text{C}$), y el apartado b) del Ejemplo 5 de los apuntes por cálculo de $k_3$ a $50\,^\circ\text{C}$. Recompilados los 3 PDFs, inspeccionado visualmente y sincronizado con GitHub.
 ================================================================================
+
+SESIÓN: 08/12/2026 - Apuntes Docentes de Integrales desde 0 (2.º Bachillerato Ciencias)
+- Prompts literales del usuario:
+  * [08/12/2026 13:16]: "VVoy a dar una clase de integrales desde 0, de qué deberia hablar?"
+  * [08/12/2026 13:16]: "2 horas"
+  * [08/12/2026 13:18]: "Hazme unos apuntes para mirarmelo yo. Nivel 2º Bach ciencias"
+- Objetivo: Planificar una clase inicial de 2 horas de integrales desde cero y generar unos apuntes de estudio/preparación docente adaptados a 2.º de Bachillerato de Ciencias (PAU / EvAU).
+- Archivos creados/actualizados:
+  * `Apuntes-y-Ejercicios/Matematicas/Integrales/apuntes_docente_integrales_desde_cero_2bach_ciencias.md`: Guía de preparación docente (mapa PAU/EvAU vs. qué no entra, derivadas críticas, Hora 1 de primitivas/linealidad/inmediatas/trucos algebraicos/cálculo de $C$, Hora 2 de casi inmediatas, resumen ejecutivo de cambio de variable/partes/racionales/Barrow/TFC, dudas frecuentes y batería de 10 ejercicios de pizarra).
+  * `Codigo-Fuente/Matematicas/apuntes_docente_integrales_desde_cero_2bach_ciencias.tex`: Fuente LaTeX compilada con `pdflatex` (4 páginas A4 limpias).
+  * `Apuntes-y-Ejercicios/Matematicas/Integrales/apuntes_docente_integrales_desde_cero_2bach_ciencias.pdf`: PDF final maquetado (452.158 bytes; excluido de GitHub por `.gitignore`).
+  * `docs/ia/ESTADO.md`: Registrado el nuevo material docente en `Matematicas/Integrales/` y `Codigo-Fuente/`.
+- Verificación técnica:
+  * Compilación limpia en 2 pasadas con `pdflatex` e inspección visual mediante `pdftoppm` de las 4 páginas (`page-1.png` a `page-4.png`) sin solapamientos ni desbordamientos.
+================================================================================
